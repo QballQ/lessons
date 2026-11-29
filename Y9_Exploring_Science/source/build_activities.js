@@ -334,12 +334,176 @@ function sheetHtml(act, cn) {
 <div class="howto">${esc(act.how)}</div>${kw}${qs}<div class="total">Total: ${total} marks</div>${check}`;
 }
 
+// ---------- label the diagram: a drawing with numbered empty boxes, and labels to cut out and stick in (or write in)
+const BW = 46, BH = 15;
+const f2 = n => Number(n).toFixed(2);
+const sv = {
+  rect: (x, y, w, h, fill = '#fff', sw = 0.4, rx = 0, dash = '') => `<rect x="${f2(x)}" y="${f2(y)}" width="${f2(w)}" height="${f2(h)}" rx="${rx}" fill="${fill}" stroke="#111" stroke-width="${sw}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`,
+  circ: (x, y, r, fill = '#fff', sw = 0.4, dash = '') => `<circle cx="${f2(x)}" cy="${f2(y)}" r="${r}" fill="${fill}" stroke="#111" stroke-width="${sw}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`,
+  ell: (x, y, rx, ry, fill = '#fff', sw = 0.4, rot = 0) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${fill}" stroke="#111" stroke-width="${sw}"${rot ? ` transform="rotate(${rot} ${x} ${y})"` : ''}/>`,
+  line: (x1, y1, x2, y2, sw = 0.4, col = '#111') => `<line x1="${f2(x1)}" y1="${f2(y1)}" x2="${f2(x2)}" y2="${f2(y2)}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/>`,
+  path: (d, fill = 'none', sw = 0.4, col = '#111') => `<path d="${d}" fill="${fill}" stroke="${col}" stroke-width="${sw}" stroke-linejoin="round" stroke-linecap="round"/>`,
+  poly: (pts, fill = '#fff', sw = 0.4) => `<polygon points="${pts.map(p => p.map(f2).join(',')).join(' ')}" fill="${fill}" stroke="#111" stroke-width="${sw}" stroke-linejoin="round"/>`,
+  text: (x, y, t, fs = 3.8, anchor = 'middle', weight = 400, fill = '#111') => `<text x="${f2(x)}" y="${f2(y)}" font-size="${fs}" text-anchor="${anchor}" font-weight="${weight}" fill="${fill}">${esc(t)}</text>`,
+};
+// Each drawing returns its height, its SVG and its slots: the key of the label, the point the line ends on, and the top left corner of the empty box.
+// The drawings are original and are not the pictures used on the Test 1 paper.
+const DIAGRAMS = {
+  cells() {
+    let s = sv.text(50, 34, 'Animal cell', 4.6, 'middle', 700) + sv.text(142, 34, 'Plant cell', 4.6, 'middle', 700);
+    s += sv.path('M 18 75 Q 14 48 40 44 Q 68 36 82 56 Q 92 76 80 98 Q 62 116 38 108 Q 20 102 18 75 Z', '#f3f3f3', 0.7);
+    s += sv.circ(52, 74, 10, '#bdbdbd', 0.5) + sv.circ(54, 72, 2.6, '#777', 0.3);
+    for (const [x, y, rot] of [[34, 60, -25], [70, 84, 35], [33, 96, 10]]) s += sv.ell(x, y, 5.6, 2.9, '#fff', 0.45, rot) + `<path d="M ${x - 3.6} ${y} q 0.9 -1.8 1.8 0 t 1.8 0 t 1.8 0 t 1.8 0" fill="none" stroke="#111" stroke-width="0.3" transform="rotate(${rot} ${x} ${y})"/>`;
+    const hex = (cx, cy, r) => [[cx - r, cy], [cx - r / 2, cy - r * 0.86], [cx + r / 2, cy - r * 0.86], [cx + r, cy], [cx + r / 2, cy + r * 0.86], [cx - r / 2, cy + r * 0.86]];
+    s += sv.poly(hex(142, 75, 36), '#d0d0d0', 0.7) + sv.poly(hex(142, 75, 33.2), '#f3f3f3', 0.35);
+    s += sv.ell(146, 78, 17, 13, '#fff', 0.45);
+    s += sv.circ(122, 66, 6.5, '#bdbdbd', 0.5) + sv.circ(123.2, 64.8, 1.8, '#777', 0.3);
+    for (const [x, y, rot] of [[134, 53, 10], [152, 52, -8], [166, 66, 60], [166, 88, -55], [157, 99, 15], [130, 98, -15], [117, 84, 70]]) s += sv.ell(x, y, 5, 3, '#8f8f8f', 0.4, rot) + sv.circ(x - 1.8, y, 0.6, '#333', 0) + sv.circ(x, y, 0.6, '#333', 0) + sv.circ(x + 1.8, y, 0.6, '#333', 0);
+    return { h: 146, svg: s, slots: [
+      { key: 'membrane', pt: [21.5, 53.8], box: [0, 6] }, { key: 'cytoplasm', pt: [64, 58], box: [48, 6] }, { key: 'wall', pt: [115, 59.5], box: [98, 6] }, { key: 'chloroplast', pt: [152, 52], box: [144, 6] },
+      { key: 'nucleus', pt: [52, 74], box: [0, 128] }, { key: 'mitochondria', pt: [70, 84], box: [48, 128] }, { key: 'vacuole', pt: [146, 78], box: [121, 128] }] };
+  },
+  microscope() {
+    const k = 0.15, X = n => (n - 380) * k + 53, Y = y => (y - 100) * k + 6, R = (n, y, w, h, fill, rx = 0.6) => sv.rect(X(n), Y(y), w * k, h * k, fill, 0.45, rx);
+    let s = R(380, 860, 560, 70, '#e3e3e3', 2);
+    s += `<path d="M ${X(880)} ${Y(860)} L ${X(880)} ${Y(420)} Q ${X(880)} ${Y(330)} ${X(790)} ${Y(300)} L ${X(700)} ${Y(280)}" fill="none" stroke="#555" stroke-width="${26 * k}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    s += R(430, 620, 420, 26, '#fff') + R(500, 606, 280, 14, '#fff', 0.3) + R(560, 598, 160, 8, '#bbb', 0.2) + R(455, 596, 50, 10, '#e3e3e3', 0.3) + R(775, 596, 50, 10, '#e3e3e3', 0.3);
+    s += sv.poly([[X(610), Y(690)], [X(670), Y(690)], [X(660), Y(646)], [X(620), Y(646)]], '#e3e3e3', 0.4) + sv.circ(X(640), Y(760), 46 * k, '#d0d0d0', 0.45);
+    for (let a = 0; a < 8; a++) s += sv.line(X(640) + Math.cos(a * Math.PI / 4) * 2.2, Y(760) + Math.sin(a * Math.PI / 4) * 2.2, X(640) + Math.cos(a * Math.PI / 4) * 4.6, Y(760) + Math.sin(a * Math.PI / 4) * 4.6, 0.3);
+    s += R(600, 150, 80, 150, '#fff') + R(585, 100, 110, 55, '#d0d0d0', 1) + R(560, 300, 160, 140, '#fff', 1);
+    s += sv.poly([[X(540), Y(440)], [X(740), Y(440)], [X(720), Y(480)], [X(560), Y(480)]], '#e3e3e3', 0.45);
+    for (const [x, h] of [[590, 70], [640, 100], [700, 125]]) s += R(x - 18, 480, 36, h, '#fff');
+    s += sv.circ(X(880), Y(560), 44 * k, '#e3e3e3', 0.5) + sv.circ(X(880), Y(560), 20 * k, '#fff', 0.45);
+    return { h: 138, svg: s, slots: [
+      { key: 'eyepiece', pt: [X(695), Y(128)], box: [144, 3] }, { key: 'arm', pt: [X(893), Y(400)], box: [144, 26] }, { key: 'coarse', pt: [X(918), Y(538)], box: [144, 49] }, { key: 'fine', pt: [X(892), Y(566)], box: [144, 72] }, { key: 'base', pt: [X(940), Y(895)], box: [144, 118] },
+      { key: 'objective', pt: [X(572), Y(520)], box: [0, 40] }, { key: 'slide', pt: [X(500), Y(613)], box: [0, 64] }, { key: 'stage', pt: [X(432), Y(640)], box: [0, 88] }, { key: 'light', pt: [X(596), Y(765)], box: [0, 112] }] };
+  },
+  atom() {
+    const cx = 95, cy = 75; let s = sv.circ(cx, cy, 22, 'none', 0.35) + sv.circ(cx, cy, 40, 'none', 0.35) + sv.circ(cx, cy, 11.6, 'none', 0.3, '1.2 1');
+    s += sv.circ(cx, cy, 3.2, '#fff', 0.4);
+    for (let a = 0; a < 8; a++) { const x = cx + 6.6 * Math.cos(a * Math.PI / 4), y = cy + 6.6 * Math.sin(a * Math.PI / 4); s += a % 2 === 0 ? sv.circ(x, y, 3.2, '#9a9a9a', 0.4) + sv.text(x, y + 1.3, '+', 3.6, 'middle', 700) : sv.circ(x, y, 3.2, '#fff', 0.4); }
+    for (const [x, y] of [[cx, cy - 22], [cx, cy + 22], [cx + 40, cy], [cx - 40, cy]]) s += sv.circ(x, y, 2.5, '#111', 0) + sv.text(x, y + 1.2, '-', 4, 'middle', 700, '#fff');
+    return { h: 140, svg: s, slots: [
+      { key: 'neutron', pt: [cx + 6.6 * Math.cos(5 * Math.PI / 4), cy + 6.6 * Math.sin(5 * Math.PI / 4)], box: [0, 30] }, { key: 'nucleus', pt: [cx + 11.6 * Math.cos(3 * Math.PI / 4), cy + 11.6 * Math.sin(3 * Math.PI / 4)], box: [0, 100] },
+      { key: 'shell', pt: [cx + 40 * Math.cos(-Math.PI / 3), cy + 40 * Math.sin(-Math.PI / 3)], box: [144, 8] }, { key: 'electron', pt: [cx + 42.5, cy], box: [144, 67.5] }, { key: 'proton', pt: [cx + 6.6, cy], box: [144, 112] }] };
+  },
+  states() {
+    const P = (x, y) => sv.circ(x, y, 4.1, '#cfcfcf', 0.4); let s = '';
+    for (const x of [10, 73, 136]) s += sv.rect(x, 34, 44, 44, '#fff', 0.6, 1.5);
+    for (const [x, y] of [[18, 42], [41, 46], [27, 57], [47, 67], [17, 71], [34, 72], [46, 40]]) s += P(x, y);                                          // gas
+    for (const [x, y] of [[78.3, 73.6], [86.9, 73.4], [95.6, 73.7], [104.2, 73.3], [112.6, 73.6], [82.4, 66.3], [91.2, 66], [99.9, 66.4], [108.6, 66],
+      [78, 59], [86.8, 58.6], [95.4, 59.1], [104.3, 58.6], [112.5, 59.2], [90.6, 51.4], [101, 51.2]]) s += P(x, y);                                 // liquid
+    for (let i = 0; i < 4; i++) for (let j = 0; j < 4; j++) s += P(145.1 + i * 8.6, 73.6 - j * 8.6);                                                    // solid
+    const arrow = (x1, x2, y) => sv.line(x1, y, x2, y, 0.7) + sv.path(`M ${x2} ${y} l ${x2 > x1 ? -3 : 3} -1.7 l 0 3.4 Z`, '#111', 0.3);
+    s += arrow(56, 70.5, 46) + arrow(71, 56.5, 66) + arrow(119, 133.5, 46) + arrow(134, 119.5, 66);
+    return { h: 132, svg: s, slots: [
+      { key: 'condensing', pt: [63.5, 45], box: [40.5, 6] }, { key: 'freezing', pt: [126.5, 45], box: [103.5, 6] },
+      { key: 'gas', pt: [32, 78.5], box: [9, 84] }, { key: 'liquid', pt: [95, 78.5], box: [72, 84] }, { key: 'solid', pt: [158, 78.5], box: [135, 84] },
+      { key: 'evaporating', pt: [63.5, 67], box: [40.5, 110] }, { key: 'melting', pt: [126.5, 67], box: [103.5, 110] }] };
+  },
+};
+function labelPages(act, cn) {
+  return act.sheets.map((sh, si) => {
+    const dg = DIAGRAMS[sh.diagram](); const r = rng(act.code + 'label' + si); const local = { ...act, cn_map: sh.cn_map };
+    let svg = dg.svg;
+    dg.slots.forEach((sl, i) => {
+      const [bx, by] = sl.box, [px, py] = sl.pt; const cl = v => Math.min(Math.max(v, bx + 8), bx + BW - 8);
+      const [sx, sy] = py > by + BH ? [cl(px), by + BH] : (py < by ? [cl(px), by] : (px > bx ? [bx + BW, by + BH / 2] : [bx, by + BH / 2]));
+      svg += sv.line(sx, sy, px, py, 0.35) + sv.circ(px, py, 0.9, '#111', 0) + sv.rect(bx, by, BW, BH, '#fff', 0.35, 1, '1.4 1') + sv.text(bx + 2.8, by + 4.3, String(i + 1), 3.2, 'middle', 700, '#555');
+    });
+    const cards = shuffle(dg.slots.map(sl => sh.labels[sl.key]), r).map(tx => { const g = cn ? note(act, tx, gloss(tx, 'exact', local)) : ''; return `<div class="card" style="height:${BH}mm;padding:0.5mm 1mm"><div style="font-size:12pt;font-weight:700;line-height:1.05">${esc(tx)}</div>${g ? `<div class="g cn" style="margin-top:0.3mm;font-size:9pt">${esc(g)}</div>` : ''}</div>`; });
+    const complete = sh.complete ? `<div class="extra" style="margin-top:2mm;line-height:1.9">${esc(sh.complete)}</div>` : '';
+    return page(act, cn, `<div style="font-weight:700;font-size:12.5pt;margin-bottom:1mm">${esc(sh.title)}</div>
+<svg xmlns="http://www.w3.org/2000/svg" width="190mm" height="${dg.h}mm" viewBox="0 0 190 ${dg.h}">${svg}</svg>${complete}
+<div style="font-weight:700;font-size:10.5pt;margin:3mm 0 1mm">Labels to cut out</div><div class="grid" style="grid-template-columns:repeat(4,${BW}mm);width:${4 * BW}mm">${cards.join('')}</div>`, si + 1, act.sheets.length);
+  });
+}
+
+// ---------- crosswords
+function crosswordLayout(words, seed) {
+  const bbox = list => { let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9; for (const p of list) { x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, p.x + (p.dir ? 0 : p.w.length - 1)); y1 = Math.max(y1, p.y + (p.dir ? p.w.length - 1 : 0)); } return { x0, y0, w: x1 - x0 + 1, h: y1 - y0 + 1 }; };
+  let best = null;
+  for (let attempt = 0; attempt < 120; attempt++) {
+    const r = rng(seed + attempt);
+    const order = words.map((w, i) => ({ w: w.a, i, k: w.a.length + (attempt ? r() * 4 : 0) })).sort((a, b) => b.k - a.k);
+    const grid = new Map(); const placed = []; const key = (x, y) => x + ',' + y; const get = (x, y) => grid.get(key(x, y));
+    const put = (o, x, y, dir) => { for (let i = 0; i < o.w.length; i++) { const cx = x + (dir ? 0 : i), cy = y + (dir ? i : 0); const c = get(cx, cy) || { ch: o.w[i], dirs: new Set() }; c.dirs.add(dir); grid.set(key(cx, cy), c); } placed.push({ i: o.i, w: o.w, x, y, dir }); };
+    const crossings = (o, x, y, dir) => {
+      const dx = dir ? 0 : 1, dy = dir ? 1 : 0, n = o.w.length;
+      if (get(x - dx, y - dy) || get(x + dx * n, y + dy * n)) return -1;           // nothing directly before or after the word
+      let cross = 0;
+      for (let i = 0; i < n; i++) { const cx = x + dx * i, cy = y + dy * i, c = get(cx, cy);
+        if (c) { if (c.ch !== o.w[i] || c.dirs.has(dir)) return -1; cross++; }
+        else if (get(cx + dy, cy + dx) || get(cx - dy, cy - dx)) return -1; }        // a new letter may not touch a neighbouring word side-on
+      return cross;
+    };
+    put(order[0], 0, 0, 0);
+    let queue = order.slice(1), progress = true;
+    while (queue.length && progress) {
+      progress = false; const next = [];
+      for (const o of queue) {
+        let bp = null;
+        for (const [kk, c] of grid) {
+          if (c.dirs.size === 2) continue;
+          const [gx, gy] = kk.split(',').map(Number); const dir = c.dirs.has(0) ? 1 : 0;
+          for (let i = 0; i < o.w.length; i++) {
+            if (o.w[i] !== c.ch) continue;
+            const x = gx - (dir ? 0 : i), y = gy - (dir ? i : 0); const cr = crossings(o, x, y, dir); if (cr < 1) continue;
+            const bb = bbox(placed.concat([{ w: o.w, x, y, dir }])); const val = cr * 8 - Math.max(bb.w, bb.h) * 1.5 - (bb.w + bb.h) * 0.5 + r() * 0.3;
+            if (!bp || val > bp.val) bp = { x, y, dir, val };
+          }
+        }
+        if (bp) { put(o, bp.x, bp.y, bp.dir); progress = true; } else next.push(o);
+      }
+      queue = next;
+    }
+    const bb = bbox(placed); const res = { placed, bb, left: queue.length, size: Math.max(bb.w, bb.h) * 100 + bb.w + bb.h };
+    if (!best || res.left < best.left || (res.left === best.left && res.size < best.size)) best = res;
+  }
+  if (best.left) throw new Error(`crossword ${seed}: ${best.left} words could not be placed`);
+  const { placed, bb } = best; placed.forEach(p => { p.x -= bb.x0; p.y -= bb.y0; });
+  const starts = [...new Set(placed.map(p => p.y * 1000 + p.x))].sort((a, b) => a - b); const numAt = new Map(starts.map((v, i) => [v, i + 1]));
+  placed.forEach(p => { p.n = numAt.get(p.y * 1000 + p.x); });
+  return { placed, w: bb.w, h: bb.h, numAt };
+}
+function crosswordSvg(lay, cell, solved) {
+  const cells = new Map();
+  lay.placed.forEach(p => { for (let i = 0; i < p.w.length; i++) cells.set((p.y + (p.dir ? i : 0)) * 1000 + p.x + (p.dir ? 0 : i), p.w[i]); });
+  let s = '';
+  for (const [k, ch] of cells) { const x = (k % 1000) * cell, y = Math.floor(k / 1000) * cell;
+    s += `<rect x="${f2(x + 0.2)}" y="${f2(y + 0.2)}" width="${f2(cell)}" height="${f2(cell)}" fill="#fff" stroke="#111" stroke-width="0.35"/>`;
+    if (lay.numAt.has(k)) s += sv.text(x + 0.9, y + cell * 0.36, String(lay.numAt.get(k)), cell * 0.3, 'start', 700);
+    if (solved) s += sv.text(x + cell / 2 + 0.2, y + cell * 0.78, ch, cell * 0.56, 'middle', 400); }
+  const W = lay.w * cell + 0.4, H = lay.h * cell + 0.4;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${f2(W)}mm" height="${f2(H)}mm" viewBox="0 0 ${f2(W)} ${f2(H)}">${s}</svg>`;
+}
+function crosswordPages(act, cn) {
+  return act.crosswords.map((cw, ci) => {
+    const lay = crosswordLayout(cw.words, act.code + 'cw' + ci); const cell = Math.min(9, 186 / lay.w, 148 / lay.h);
+    const clue = p => { const w = cw.words[p.i]; if (cn && w.cn) note(act, w.a, w.cn); return `<div style="display:flex;margin-bottom:0.9mm"><b style="flex:0 0 7mm">${p.n}</b><span>${esc(w.clue)} (${w.a.length})${cn && w.cn ? ` <span class="cn" style="color:#333">${esc(w.cn)}</span>` : ''}</span></div>`; };
+    const list = dir => lay.placed.filter(p => p.dir === dir).sort((a, b) => a.n - b.n).map(clue).join('');
+    return page(act, cn, `<div style="font-weight:700;font-size:12.5pt;margin-bottom:2mm">${esc(cw.title)} crossword <span style="font-weight:400;font-size:10pt">&nbsp; Name ______________________</span></div>
+<div style="text-align:center">${crosswordSvg(lay, cell, false)}</div>
+<div style="display:flex;gap:6mm;margin-top:3mm;font-size:10pt;line-height:1.22"><div style="flex:1"><div style="font-weight:700;font-size:11.5pt;margin-bottom:1mm">Across</div>${list(0)}</div><div style="flex:1"><div style="font-weight:700;font-size:11.5pt;margin-bottom:1mm">Down</div>${list(1)}</div></div>`, ci + 1, act.crosswords.length);
+  });
+}
+
+// ---------- spot the mistake cards
+function mistakePages(act, cn) {
+  return act.sets.map((set, si) => {
+    const cards = set.cards.map((c, i) => { const g = cn ? note(act, c.say, gloss(c.say, 'embed', act)) : ''; return `<div class="card" style="height:59mm;padding:3mm 5mm 4mm"><div style="font-size:8.5pt;letter-spacing:0.3mm;text-transform:uppercase;color:#444;margin-bottom:2mm"><span style="font-family:'DejaVu Sans',sans-serif">&#10007;</span> Spot the mistake</div><div style="font-size:${fsFor(c.say, [[60, 14.5], [95, 13.2], [999, 12]])}pt;line-height:1.2">&ldquo;${esc(c.say)}&rdquo;</div>${g ? `<div class="g cn">${esc(g)}</div>` : ''}<span class="tag">${esc(act.code)} · ${set.letter}${i + 1}</span></div>`; }).join('');
+    return page(act, cn, `<div style="font-weight:700;font-size:11.5pt;margin-bottom:1.5mm">${esc(set.title)}</div><div class="grid" style="grid-template-columns:repeat(2,1fr)">${cards}</div>`, si + 1, act.sets.length);
+  });
+}
+
 // ---------- teacher guide
 function guideHtml(pageCounts) {
   const acts = data.activities; const L = 'ABCDEFGHIJKL';
-  const kindName = { tarsia: 'Tarsia puzzle', sort: 'Card sort', sequence: 'Sequencing strips', dominoes: 'Dominoes', loop: 'Loop cards', graphs: 'Graph match', sheet: 'Individual sheet' };
+  const kindName = { tarsia: 'Tarsia puzzle', sort: 'Card sort', sequence: 'Sequencing strips', dominoes: 'Dominoes', loop: 'Loop cards', graphs: 'Graph match', sheet: 'Individual sheet', label: 'Label the diagram', crossword: 'Crossword', mistakes: 'Spot the mistake' };
+  const core = acts.filter(a => a.lesson), extras = acts.filter(a => !a.lesson);
+  const cut = a => (a.kind === 'sheet' || a.kind === 'crossword') ? 'no' : (a.kind === 'label' ? 'labels only' : 'yes');
   let h = `<h1>${esc(data.title)}: teacher guide and answers</h1><div class="sub">${esc(data.subtitle)}</div>
-<p>${acts.length} printable activities for four 40-minute revision lessons: tarsia puzzles, card sorts, dominoes, loop cards, sequencing strips, a graph match and an individual check sheet for each lesson. Group and pair work comes first in each lesson; the individual sheet at the end shows each student what they still need to revise.</p>
+<p>${core.length} printable activities for four 40-minute revision lessons: tarsia puzzles, card sorts, dominoes, loop cards, sequencing strips, a graph match and an individual check sheet for each lesson. Group and pair work comes first in each lesson; the individual sheet at the end shows each student what they still need to revise.${extras.length ? ` ${extras.length} extra activities (${extras.map(a => `${a.code} ${a.title.toLowerCase()}`).join(', ')}) can be added where you need them.` : ''}</p>
 <h2>Before the lesson</h2>
 <ul><li><b>Two versions of everything.</b> The <b>English</b> folder has the standard sheets. The <b>Chinese_support</b> folder has the same sheets with Chinese under the key words (file names end in _CN). The questions and answers are the same, so a group can mix both versions. The Chinese is a draft and needs a native-speaker check before use.</li>
 <li><b>Printing.</b> A4, single-sided, black and white. Thin card lasts longer. Print each group's set on a different colour of paper if you can, so that mixed-up sets are easy to separate. Every card carries its activity code in the corner.</li>
@@ -352,12 +516,13 @@ function guideHtml(pageCounts) {
     h += `<div class="keep"><h3>Lesson ${ls.n}: ${esc(ls.title)} <span class="small">(${esc(ls.guide)})</span></h3><table><tr><th style="width:14mm">Minutes</th><th>Activity</th><th style="width:30mm">Grouping</th></tr>${ls.plan.map(p => `<tr><td>${p.min}</td><td>${esc(p.what)}</td><td>${esc(p.who)}</td></tr>`).join('')}<tr><td><b>${ls.plan.reduce((a, p) => a + p.min, 0)}</b></td><td colspan="2"><b>Total</b></td></tr></table></div>`;
   });
   h += `<p class="small">Four revision lessons in a row is a lot, so change the grouping each time: tarsia and dominoes in threes, card sorts in pairs, the check sheet alone. Any activity also works as a station in a carousel, or as a starter in a normal lesson.</p>
+${extras.length ? `<div class="keep"><h3>Extra activities</h3><p>${esc(data.extras_note || '')}</p><ul>${extras.map(a => `<li><b>${a.code} ${esc(a.title)}</b> (${esc(a.who)}, about ${a.min} minutes). ${esc(a.use || '')}</li>`).join('')}</ul></div>` : ''}
 <h2 class="newpage">Print list</h2><table><tr><th style="width:11mm">Code</th><th>Activity</th><th style="width:26mm">Type</th><th style="width:13mm">Sheets</th><th style="width:52mm">Copies</th><th style="width:16mm">Cut out?</th></tr>
-${acts.map(a => `<tr><td><b>${a.code}</b></td><td>${esc(a.title)}</td><td>${kindName[a.kind]}</td><td>${pageCounts[a.code] || ''}</td><td>${esc(a.copies)}</td><td>${a.kind === 'sheet' ? 'no' : 'yes'}</td></tr>`).join('')}</table>
+${acts.map(a => `<tr><td><b>${a.code}</b></td><td>${esc(a.title)}</td><td>${kindName[a.kind]}</td><td>${pageCounts[a.code] || ''}</td><td>${esc(a.copies)}</td><td>${cut(a)}</td></tr>`).join('')}</table>
 <p class="small">File names: English/${acts[0].code}_${acts[0].slug}.pdf and Chinese_support/${acts[0].code}_${acts[0].slug}_CN.pdf, and so on. ${esc(data.id)}_All_English.pdf and ${esc(data.id)}_All_CN.pdf hold every sheet in one file.</p>
 <h2 class="newpage">Answers</h2>`;
   acts.forEach(a => {
-    h += `<div class="${a.kind === 'tarsia' ? '' : ''}"><h3><span class="code">${a.code}</span> ${esc(a.title)} <span class="small">(lesson ${a.lesson}, ${esc(a.who)}, ${a.min} minutes)</span></h3>`;
+    h += `<div class="${a.kind === 'tarsia' ? '' : ''}"><h3><span class="code">${a.code}</span> ${esc(a.title)} <span class="small">(${a.lesson ? 'lesson ' + a.lesson : 'extra'}, ${esc(a.who)}, ${a.min} minutes)</span></h3>`;
     if (a.kind === 'tarsia') {
       h += `<div class="keep"><p class="small">Questions are printed in bold and answers in normal type. The finished triangle, with the piece numbers printed on the triangles:</p>${tarsiaSolutionSvg(a)}</div>
 <div class="keep"><table><tr><th>Bold side</th><th>Matches</th><th>Bold side</th><th>Matches</th></tr>${Array.from({ length: Math.ceil(a.pairs.length / 2) }, (_, i) => { const p = a.pairs[i], q = a.pairs[i + Math.ceil(a.pairs.length / 2)]; return `<tr><td><b>${esc(T(p[0]).en)}</b></td><td>${esc(T(p[1]).en)}</td><td>${q ? `<b>${esc(T(q[0]).en)}</b>` : ''}</td><td>${q ? esc(T(q[1]).en) : ''}</td></tr>`; }).join('')}</table></div>`;
@@ -378,6 +543,13 @@ ${acts.map(a => `<tr><td><b>${a.code}</b></td><td>${esc(a.title)}</td><td>${kind
     } else if (a.kind === 'graphs') {
       const { gOrder, tOrder } = graphModel(a);
       h += `<div class="keep"><table><tr><th style="width:16mm">Graph</th><th style="width:28mm">Description card</th><th>Description</th></tr>${gOrder.map((idx, k) => `<tr><td><b>${L[k]}</b> (${a.pairs[idx].y}-time)</td><td>${tOrder.indexOf(idx) + 1}</td><td>${esc(a.pairs[idx].text)}</td></tr>`).join('')}</table></div>`;
+    } else if (a.kind === 'label') {
+      a.sheets.forEach(sh => { const dg = DIAGRAMS[sh.diagram](); h += `<div class="keep"><p><b>${esc(sh.title)}:</b> ${dg.slots.map((sl, i) => `${i + 1} ${esc(sh.labels[sl.key])}`).join(', ')}.${sh.complete_answer ? ` <b>Then complete:</b> ${esc(sh.complete_answer)}` : ''}</p></div>`; });
+    } else if (a.kind === 'crossword') {
+      a.crosswords.forEach((cw, ci) => { const lay = crosswordLayout(cw.words, a.code + 'cw' + ci); const list = dir => lay.placed.filter(p => p.dir === dir).sort((x, y) => x.n - y.n).map(p => `${p.n} ${p.w.toLowerCase()}`).join(', ');
+        h += `<div class="keep"><p><b>${esc(cw.title)}</b></p><div style="display:flex;gap:6mm;align-items:flex-start"><div>${crosswordSvg(lay, Math.min(5.2, 95 / lay.w), true)}</div><div class="small" style="flex:1"><p><b>Across:</b> ${list(0)}.</p><p><b>Down:</b> ${list(1)}.</p></div></div></div>`; });
+    } else if (a.kind === 'mistakes') {
+      a.sets.forEach(set => { h += `<div class="keep"><p><b>${esc(set.title)}</b></p><table><tr><th style="width:10mm">Card</th><th style="width:38%">The mistake</th><th>A correct version</th></tr>${set.cards.map((c, i) => `<tr><td>${set.letter}${i + 1}</td><td>${esc(c.say)}</td><td>${esc(c.fix)}</td></tr>`).join('')}</table></div>`; });
     } else if (a.kind === 'sheet') {
       h += `<table><tr><th style="width:9mm">Q</th><th>Answer</th><th style="width:13mm">Marks</th></tr>${a.questions.map((q, i) => `<tr><td>${i + 1}</td><td>${esc(q.answer)}</td><td>${q.marks}</td></tr>`).join('')}<tr><td></td><td><b>Total</b></td><td><b>${a.questions.reduce((s, q) => s + q.marks, 0)}</b></td></tr></table>`;
     }
@@ -396,7 +568,7 @@ ${acts.map(a => `<tr><td><b>${a.code}</b></td><td>${esc(a.title)}</td><td>${kind
     await pg.pdf({ path: file, format: 'A4', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: true, headerTemplate: '<span></span>',
       footerTemplate: `<div style="width:100%;font-size:7.5pt;color:#555;padding:0 12mm;display:flex;justify-content:space-between;font-family:Carlito,Arial,sans-serif"><span>${esc(footer)}</span><span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>` });
   };
-  const makers = { tarsia: tarsiaPages, sort: sortPages, sequence: seqPages, dominoes: dominoPages, loop: loopPages, graphs: graphPages };
+  const makers = { tarsia: tarsiaPages, sort: sortPages, sequence: seqPages, dominoes: dominoPages, loop: loopPages, graphs: graphPages, label: labelPages, crossword: crosswordPages, mistakes: mistakePages };
   const pageCounts = {}; const manifest = { en: [], cn: [] };
   for (const act of data.activities) {
     for (const cn of [false, true]) {

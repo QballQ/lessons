@@ -1909,6 +1909,516 @@
      ]
     ]
    }
+  },
+  {
+   "code": "E1",
+   "lesson": 0,
+   "kind": "label",
+   "slug": "Label_the_diagram",
+   "title": "Label the diagram",
+   "who": "individual or pairs",
+   "min": 6,
+   "copies": "one sheet per student or pair (four sheets; about 6 minutes each)",
+   "use": "E1 fits lesson 2: the cells and microscope sheets in place of B2, the atom and states of matter sheets after B3.",
+   "how": "Cut out the labels at the bottom of the page. Stick each label in the correct box. If you have no glue, write the words in the boxes.",
+   "sheets": [
+    {
+     "diagram": "cells",
+     "title": "An animal cell and a plant cell",
+     "labels": {
+      "membrane": "cell membrane",
+      "cytoplasm": "cytoplasm",
+      "nucleus": "nucleus",
+      "mitochondria": "mitochondria",
+      "wall": "cell wall",
+      "chloroplast": "chloroplast",
+      "vacuole": "vacuole"
+     }
+    },
+    {
+     "diagram": "microscope",
+     "title": "The light microscope",
+     "labels": {
+      "eyepiece": "eyepiece lens",
+      "arm": "arm",
+      "coarse": "coarse focus knob",
+      "fine": "fine focus knob",
+      "base": "base",
+      "objective": "objective lens",
+      "slide": "slide",
+      "stage": "stage",
+      "light": "light"
+     }
+    },
+    {
+     "diagram": "atom",
+     "title": "Inside an atom",
+     "cn_map": {
+      "nucleus": "原子核"
+     },
+     "labels": {
+      "neutron": "neutron",
+      "nucleus": "nucleus",
+      "shell": "electron shell",
+      "electron": "electron",
+      "proton": "proton"
+     },
+     "complete": "Then complete: This atom has ______ protons, ______ neutrons and ______ electrons.   Its atomic number is ______ and its mass number is ______.   Its electron configuration is ____________.",
+     "complete_answer": "4 protons, 5 neutrons and 4 electrons; atomic number 4, mass number 9; electron configuration 2,2 (it is beryllium)."
+    },
+    {
+     "diagram": "states",
+     "title": "States of matter and changes of state",
+     "labels": {
+      "gas": "gas",
+      "liquid": "liquid",
+      "solid": "solid",
+      "condensing": "condensing",
+      "freezing": "freezing",
+      "evaporating": "evaporating",
+      "melting": "melting"
+     }
+    }
+   ]
+  },
+  {
+   "code": "E2",
+   "lesson": 0,
+   "kind": "crossword",
+   "slug": "Crosswords",
+   "title": "Crosswords",
+   "who": "individual",
+   "min": 12,
+   "copies": "one per student (three crosswords, one page each)",
+   "use": "E2 is quiet individual work: homework, early finishers, or the last ten minutes of lessons 1, 2 and 3.",
+   "how": "Read each clue and write the answer in the grid, one letter in each square. The number in brackets is the number of letters.",
+   "crosswords": [
+    {
+     "title": "Biology",
+     "words": [
+      {
+       "a": "VARIATION",
+       "clue": "Differences between living things",
+       "cn": "变异"
+      },
+      {
+       "a": "SPECIES",
+       "clue": "A group of organisms that can breed to produce fertile offspring",
+       "cn": "物种"
+      },
+      {
+       "a": "ABIOTIC",
+       "clue": "A non-living factor in the environment, such as soil pH",
+       "cn": "非生物的"
+      },
+      {
+       "a": "INHERITED",
+       "clue": "Variation passed on from parents is ... variation",
+       "cn": "遗传的"
+      },
+      {
+       "a": "CONTINUOUS",
+       "clue": "Variation that can have any value in a range",
+       "cn": "连续的"
+      },
+      {
+       "a": "GENE",
+       "clue": "A section of DNA that controls a characteristic",
+       "cn": "基因"
+      },
+      {
+       "a": "GAMETE",
+       "clue": "A sex cell",
+       "cn": "配子"
+      },
+      {
+       "a": "ZYGOTE",
+       "clue": "A fertilised egg cell",
+       "cn": "受精卵"
+      },
+      {
+       "a": "FERTILISATION",
+       "clue": "The joining of a sperm cell and an egg cell",
+       "cn": "受精"
+      },
+      {
+       "a": "ADAPTATION",
+       "clue": "A feature that helps an organism to survive",
+       "cn": "适应性特征"
+      },
+      {
+       "a": "EXTINCT",
+       "clue": "No living members of the species are left",
+       "cn": "灭绝的"
+      },
+      {
+       "a": "COMPETITION",
+       "clue": "Organisms need the same resources, so there is ...",
+       "cn": "竞争"
+      },
+      {
+       "a": "EVOLUTION",
+       "clue": "Change in a species over many generations",
+       "cn": "进化"
+      },
+      {
+       "a": "NUCLEUS",
+       "clue": "The part of a cell that holds the chromosomes",
+       "cn": "细胞核"
+      },
+      {
+       "a": "CHLOROPLAST",
+       "clue": "The part of a plant cell that traps light",
+       "cn": "叶绿体"
+      },
+      {
+       "a": "VACUOLE",
+       "clue": "The part of a plant cell that is full of cell sap",
+       "cn": "液泡"
+      },
+      {
+       "a": "CYTOPLASM",
+       "clue": "The jelly where a cell's chemical reactions happen",
+       "cn": "细胞质"
+      },
+      {
+       "a": "MAGNIFICATION",
+       "clue": "Eyepiece lens x objective lens gives the total ...",
+       "cn": "放大倍数"
+      }
+     ]
+    },
+    {
+     "title": "Chemistry",
+     "words": [
+      {
+       "a": "SOLID",
+       "clue": "The state with particles in a regular pattern",
+       "cn": "固体"
+      },
+      {
+       "a": "LIQUID",
+       "clue": "The state that can flow but cannot be compressed",
+       "cn": "液体"
+      },
+      {
+       "a": "GAS",
+       "clue": "The state with particles far apart",
+       "cn": "气体"
+      },
+      {
+       "a": "PARTICLE",
+       "clue": "A tiny piece of matter, drawn as a circle in the model",
+       "cn": "粒子"
+      },
+      {
+       "a": "VIBRATE",
+       "clue": "How the particles move in a solid",
+       "cn": "振动"
+      },
+      {
+       "a": "MELTING",
+       "clue": "The change from solid to liquid",
+       "cn": "熔化"
+      },
+      {
+       "a": "FREEZING",
+       "clue": "The change from liquid to solid",
+       "cn": "凝固"
+      },
+      {
+       "a": "CONDENSING",
+       "clue": "The change from gas to liquid",
+       "cn": "液化"
+      },
+      {
+       "a": "EVAPORATING",
+       "clue": "The change from liquid to gas",
+       "cn": "蒸发"
+      },
+      {
+       "a": "ATOM",
+       "clue": "The smallest part of an element",
+       "cn": "原子"
+      },
+      {
+       "a": "PROTON",
+       "clue": "A particle with a charge of +1",
+       "cn": "质子"
+      },
+      {
+       "a": "NEUTRON",
+       "clue": "A particle in the nucleus with no charge",
+       "cn": "中子"
+      },
+      {
+       "a": "ELECTRON",
+       "clue": "A particle with a charge of -1",
+       "cn": "电子"
+      },
+      {
+       "a": "NUCLEUS",
+       "clue": "The centre of an atom",
+       "cn": "原子核"
+      },
+      {
+       "a": "SHELL",
+       "clue": "Electrons are found in these; the first one holds 2",
+       "cn": "电子层"
+      },
+      {
+       "a": "GROUP",
+       "clue": "A column of the periodic table",
+       "cn": "族"
+      },
+      {
+       "a": "PERIOD",
+       "clue": "A row of the periodic table",
+       "cn": "周期"
+      },
+      {
+       "a": "HALOGENS",
+       "clue": "The name of the elements in group 7",
+       "cn": "卤素"
+      }
+     ]
+    },
+    {
+     "title": "Physics",
+     "words": [
+      {
+       "a": "DENSITY",
+       "clue": "Mass divided by volume",
+       "cn": "密度"
+      },
+      {
+       "a": "MASS",
+       "clue": "The amount of matter in an object, measured in kilograms",
+       "cn": "质量"
+      },
+      {
+       "a": "VOLUME",
+       "clue": "The space an object takes up",
+       "cn": "体积"
+      },
+      {
+       "a": "SCALAR",
+       "clue": "A quantity with size only",
+       "cn": "标量"
+      },
+      {
+       "a": "VECTOR",
+       "clue": "A quantity with size and direction",
+       "cn": "矢量"
+      },
+      {
+       "a": "NEWTON",
+       "clue": "The unit of force",
+       "cn": "牛顿"
+      },
+      {
+       "a": "JOULE",
+       "clue": "The unit of energy",
+       "cn": "焦耳"
+      },
+      {
+       "a": "KILOGRAM",
+       "clue": "The SI unit of mass",
+       "cn": "千克"
+      },
+      {
+       "a": "METRE",
+       "clue": "The SI unit of length",
+       "cn": "米"
+      },
+      {
+       "a": "KINETIC",
+       "clue": "The energy store of a moving object",
+       "cn": "动能"
+      },
+      {
+       "a": "THERMAL",
+       "clue": "The energy store of a hot object",
+       "cn": "热能"
+      },
+      {
+       "a": "CHEMICAL",
+       "clue": "The energy store in food, fuel and batteries",
+       "cn": "化学能"
+      },
+      {
+       "a": "EFFICIENCY",
+       "clue": "Useful energy divided by total energy",
+       "cn": "效率"
+      },
+      {
+       "a": "SPEED",
+       "clue": "Distance divided by time",
+       "cn": "速度"
+      },
+      {
+       "a": "STATIONARY",
+       "clue": "Not moving",
+       "cn": "静止"
+      },
+      {
+       "a": "BALANCED",
+       "clue": "Forces that are equal in size and opposite in direction",
+       "cn": "平衡的"
+      },
+      {
+       "a": "FRICTION",
+       "clue": "The force between two surfaces that slows a sliding object",
+       "cn": "摩擦力"
+      },
+      {
+       "a": "WEIGHT",
+       "clue": "The force of gravity on an object",
+       "cn": "重力"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "E3",
+   "lesson": 0,
+   "kind": "mistakes",
+   "slug": "Spot_the_mistake",
+   "title": "Spot the mistake",
+   "who": "pairs or groups of 3",
+   "min": 8,
+   "copies": "one set per group (three pages: biology, chemistry, physics)",
+   "use": "E3 works as a starter: the biology page in lesson 1, the chemistry page in lesson 2 and the physics page in lesson 3.",
+   "how": "Cut out the cards. Each card has a mistake. Take turns to read a card aloud. Say what is wrong, agree on the correct sentence and write it in your book.",
+   "sets": [
+    {
+     "title": "Biology",
+     "letter": "B",
+     "cards": [
+      {
+       "say": "A scar is an example of inherited variation.",
+       "fix": "A scar is caused by the surroundings, so it is environmental variation."
+      },
+      {
+       "say": "Polar bears grew thick fur because they needed to keep warm.",
+       "fix": "Animals do not change because they need to. Bears with genes for thicker fur were more likely to survive and reproduce, so over many generations thick fur became common."
+      },
+      {
+       "say": "Continuous variation means the characteristic keeps changing all the time.",
+       "fix": "Continuous variation means the characteristic can have any value in a range, such as hand span."
+      },
+      {
+       "say": "A human egg cell has 46 chromosomes.",
+       "fix": "A gamete has half the number: 23. The zygote has 46."
+      },
+      {
+       "say": "An extinct species has only a few members left.",
+       "fix": "That is an endangered species. Extinct means that no members are left alive."
+      },
+      {
+       "say": "Animal cells have a cell wall.",
+       "fix": "Only plant cells have a cell wall. Animal cells have a cell membrane but no cell wall."
+      },
+      {
+       "say": "To find the total magnification, add the eyepiece and objective magnifications.",
+       "fix": "Multiply them: total magnification = eyepiece magnification x objective magnification."
+      },
+      {
+       "say": "Start with the highest power objective lens because it shows the most detail.",
+       "fix": "Start with the lowest power objective lens. It is easier to find the specimen and to focus."
+      }
+     ]
+    },
+    {
+     "title": "Chemistry",
+     "letter": "C",
+     "cards": [
+      {
+       "say": "The particles in a solid do not move.",
+       "fix": "They vibrate about fixed positions."
+      },
+      {
+       "say": "When a substance is heated, its particles get bigger.",
+       "fix": "The particles stay the same size. They move faster and, in liquids and gases, further apart."
+      },
+      {
+       "say": "When ice melts, its mass gets smaller.",
+       "fix": "The mass stays the same. The particles are the same; only their arrangement changes."
+      },
+      {
+       "say": "Condensing is when a liquid turns into a gas.",
+       "fix": "Condensing is gas to liquid. Liquid to gas is evaporating or boiling."
+      },
+      {
+       "say": "The electrons are found in the nucleus of an atom.",
+       "fix": "Protons and neutrons are in the nucleus. Electrons are in shells around the nucleus."
+      },
+      {
+       "say": "The mass number is the number of neutrons in an atom.",
+       "fix": "Mass number = protons + neutrons. Neutrons = mass number - atomic number."
+      },
+      {
+       "say": "The first electron shell can hold 8 electrons.",
+       "fix": "The first shell holds up to 2 electrons. The second and third hold up to 8."
+      },
+      {
+       "say": "An atom with the electron configuration 2,8,3 is in group 2.",
+       "fix": "It has three outer electrons, so it is in group 3 (and in period 3, because it has three shells)."
+      }
+     ]
+    },
+    {
+     "title": "Physics",
+     "letter": "P",
+     "cards": [
+      {
+       "say": "The SI unit of mass is the gram.",
+       "fix": "The SI unit of mass is the kilogram (kg)."
+      },
+      {
+       "say": "density = volume ÷ mass",
+       "fix": "density = mass ÷ volume"
+      },
+      {
+       "say": "An object floats in water if its density is greater than 1 g/cm³.",
+       "fix": "It floats if its density is less than the density of water (1 g/cm³). If it is denser, it sinks."
+      },
+      {
+       "say": "Speed is a vector because it has a size.",
+       "fix": "Speed is a scalar: it has size only. Velocity is the vector, with size and direction."
+      },
+      {
+       "say": "A car moving at a constant speed has no forces acting on it.",
+       "fix": "Forces do act on it, but they are balanced, so its speed does not change."
+      },
+      {
+       "say": "Energy is used up when a lamp is switched on.",
+       "fix": "Energy is never used up or destroyed. It is transferred to other stores, mostly by light and by heating the surroundings."
+      },
+      {
+       "say": "Electricity is an energy store.",
+       "fix": "Electricity is a way of transferring energy. It cannot be stored."
+      },
+      {
+       "say": "A horizontal line on a distance-time graph shows a constant speed.",
+       "fix": "It shows that the object is stationary. (On a speed-time graph a horizontal line shows a constant speed.)"
+      }
+     ]
+    }
+   ],
+   "cn_cards": {
+    "Polar bears grew thick fur because they needed to keep warm.": "polar bear 北极熊 · fur 毛皮",
+    "When ice melts, its mass gets smaller.": "ice 冰 · melts 熔化 · mass 质量",
+    "density = volume ÷ mass": "density 密度 · volume 体积 · mass 质量",
+    "The SI unit of mass is the gram.": "SI unit 国际单位 · mass 质量 · gram 克",
+    "Energy is used up when a lamp is switched on.": "energy 能量 · used up 用完 · lamp 灯",
+    "Continuous variation means the characteristic keeps changing all the time.": "continuous variation 连续变异 · characteristic 特征",
+    "An atom with the electron configuration 2,8,3 is in group 2.": "atom 原子 · electron configuration 电子排布 · group 族",
+    "When a substance is heated, its particles get bigger.": "substance 物质 · heated 加热 · particle 粒子",
+    "An object floats in water if its density is greater than 1 g/cm³.": "floats 漂浮 · density 密度"
+   }
   }
- ]
+ ],
+ "extras_note": "Three extra activities sit outside the four lesson plans. Use them for early finishers, as homework, as a starter, or in place of an activity a class has already done."
 }
