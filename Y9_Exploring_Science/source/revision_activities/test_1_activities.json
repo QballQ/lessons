@@ -1,0 +1,1914 @@
+{
+ "id": "Test_1_Activities",
+ "title": "Test 1 revision activities",
+ "subtitle": "Year 9 Science · four revision lessons before Test 1 · biology, chemistry and physics",
+ "note": "Card sorts, tarsia puzzles, dominoes, loop cards, sequencing strips, graph matching and individual check sheets for the four revision lessons before Test 1. Every activity is built in an English version and a CN version (Chinese under the key words; the questions are identical). The examples are not the ones on the Test 1 paper (no peppered moths, sodium, fluorine, chlorine, skydiver, or x10 and x4 lenses), apart from core definitions that students must know, such as the SI units and the law of conservation of energy.",
+ "cn_cards_note": "Chinese printed on the CN cards where the glossary alone is not enough: the exact card text, then its Chinese. Draft, needs a native-speaker check.",
+ "cn_cards": {
+  "Both": "两者都有",
+  "animals that graze on the plants": "吃这些植物的动物",
+  "how fast you can run": "跑步的速度",
+  "how salty the water is": "水的含盐量",
+  "how tall a tree grows": "树能长多高",
+  "insects that pollinate flowers": "为花传粉的昆虫",
+  "pea flowers: purple or white": "豌豆花：紫色或白色",
+  "pea seeds: round or wrinkled": "豌豆种子：圆粒或皱粒",
+  "people cutting down trees": "人类砍伐树木",
+  "the colour of a pea flower": "豌豆花的颜色",
+  "the length of a leaf": "叶片的长度",
+  "weeds growing nearby": "附近生长的杂草",
+  "earlobes: attached or free": "耳垂：连着或分离",
+  "dimples or no dimples": "有酒窝或没有酒窝",
+  "competition for food": "争夺食物（竞争）",
+  "natural hair colour": "天生的发色",
+  "the language you speak": "你说的语言",
+  "oxygen in pond water": "池塘水中的氧气",
+  "mineral salts in the soil": "土壤中的矿物盐",
+  "left-handed or right-handed": "左撇子或右撇子",
+  "Found in animal cells and plant cells": "动物细胞和植物细胞都有",
+  "Found in plant cells only": "只有植物细胞有",
+  "large vacuole": "大液泡",
+  "a jelly where the cell's chemical reactions happen": "chemical reactions 化学反应",
+  "controls what goes into and out of the cell": "controls 控制 · into and out 进出",
+  "a puddle dries up in the sun": "水坑在阳光下变干",
+  "an ice cube turns to water": "冰块变成水",
+  "water drops form on a cold window": "冷窗户上形成水珠",
+  "water turns to ice": "水结成冰",
+  "cannot flow": "不能流动",
+  "can flow, but cannot be compressed": "能流动，但不能被压缩",
+  "can be compressed (squashed)": "能被压缩",
+  "an iron nail at room temperature": "铁钉（室温下）",
+  "cooking oil at room temperature": "食用油（室温下）",
+  "oxygen at room temperature": "氧气（室温下）",
+  "Evaporating or boiling": "蒸发或沸腾",
+  "SI unit of mass": "质量的国际单位",
+  "SI unit of time": "时间的国际单位",
+  "SI unit of length": "长度的国际单位",
+  "SI unit of volume": "体积的国际单位",
+  "unit of force": "力的单位",
+  "unit of energy": "能量的单位",
+  "unit of speed": "速度的单位",
+  "density =": "密度",
+  "speed =": "速度",
+  "efficiency =": "效率",
+  "kilogram (kg)": "千克",
+  "second (s)": "秒",
+  "metre (m)": "米",
+  "cubic metre (m³)": "立方米",
+  "newton (N)": "牛顿",
+  "joule (J)": "焦耳",
+  "mass ÷ volume": "质量 ÷ 体积",
+  "distance ÷ time": "距离 ÷ 时间",
+  "useful energy ÷ total energy": "有用能量 ÷ 总能量",
+  "speed: 100 m in 20 s": "速度",
+  "speed: 150 m in 10 s": "速度",
+  "density: 60 g, 20 cm³": "密度",
+  "density: 40 g, 80 cm³": "密度",
+  "distance: 4 m/s for 10 s": "距离",
+  "mass: 2 g/cm³, 9 cm³": "质量",
+  "Scalar: size only": "标量：只有大小",
+  "Vector: size and direction": "矢量：有大小和方向",
+  "30 km to the east": "向东30 km",
+  "Way of transferring energy": "能量转移的方式",
+  "elastic potential (strain) energy": "弹性势能（应变能）",
+  "a ball slowing down as it rolls across grass": "球在草地上滚动并减速",
+  "a boat floating still on a lake": "小船静止漂浮在湖面上",
+  "a book resting on a table": "书静止放在桌子上",
+  "a car pulling away from traffic lights": "汽车从红绿灯处起步加速",
+  "a car travelling at a steady 50 km/h on a straight road": "汽车在直路上以50 km/h匀速行驶",
+  "a car turning a corner": "汽车转弯",
+  "a cyclist at a constant speed in a straight line": "骑车人沿直线匀速行驶",
+  "a lamp hanging from the ceiling": "吊在天花板上的灯",
+  "a rocket speeding up after launch": "火箭发射后加速",
+  "an apple just starting to fall from a tree": "苹果刚开始从树上落下",
+  "a cup of hot water": "一杯热水",
+  "a moving car": "行驶的汽车",
+  "a stretched bow": "拉开的弓",
+  "food, fuel and batteries": "食物、燃料和电池",
+  "water behind a high dam": "高坝后面的水",
+  "accelerating (speeding up)": "加速",
+  "decelerating (slowing down) until it stops": "减速直到停止",
+  "moves away, then comes back to the start": "离开后又回到起点",
+  "moves, stops for a rest, then moves faster": "运动，停下休息，然后更快地运动",
+  "moves at a constant speed, then stops": "匀速运动，然后停止",
+  "moving at a fast constant speed": "快速匀速运动",
+  "moving at a slow constant speed": "慢速匀速运动",
+  "travels at the same speed all the time": "速度一直不变",
+  "stationary (not moving)": "静止（不动）",
+  "a quantity with size and direction": "quantity 物理量 · size 大小 · direction 方向",
+  "a quantity with size only": "quantity 物理量 · size 大小",
+  "the green parts of a plant cell that trap light": "plant cell 植物细胞 · light 光",
+  "the part that supports a plant cell": "plant cell 植物细胞 · supports 支撑",
+  "the state that can be compressed": "state 状态 · compressed 被压缩",
+  "the word for 'not moving'": "not moving 不动",
+  "the word for differences between living things": "differences 差异 · living things 生物",
+  "the particle with no charge": "particle 粒子 · charge 电荷",
+  "the particle found in shells around the nucleus": "particle 粒子 · nucleus 原子核",
+  "the law that says energy cannot be created or destroyed": "energy 能量 · created 创造 · destroyed 消灭",
+  "forces that are equal in size and opposite in direction": "forces 力 · size 大小 · direction 方向",
+  "the unit of force": "unit 单位 · force 力",
+  "the unit of energy": "unit 单位 · energy 能量",
+  "a factor caused by living things": "factor 因素 · living things 生物",
+  "controls what goes into and out of a cell": "controls 控制 · cell 细胞",
+  "a non-living factor in the environment": "non-living 非生物的 · environment 环境",
+  "a section of DNA": "一段DNA"
+ },
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Biology: variation, inheritance, adaptation and natural selection",
+   "guide": "Revision guide sections 1 to 4",
+   "plan": [
+    {
+     "min": 2,
+     "what": "Set up: groups of 3, hand out A1.",
+     "who": "class"
+    },
+    {
+     "min": 13,
+     "what": "A1 Tarsia: 9A key words. Groups build the large triangle.",
+     "who": "groups of 3"
+    },
+    {
+     "min": 10,
+     "what": "A2 Card sorts: abiotic or biotic; inherited, environmental or both; continuous or discontinuous.",
+     "who": "pairs"
+    },
+    {
+     "min": 5,
+     "what": "A3 Sequencing: natural selection in giraffes. Put the strips in order.",
+     "who": "pairs"
+    },
+    {
+     "min": 8,
+     "what": "A4 Biology check sheet, in silence.",
+     "who": "individual"
+    },
+    {
+     "min": 2,
+     "what": "Read out the A4 answers; students mark in green pen.",
+     "who": "class"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Cells, the microscope and chemistry",
+   "guide": "Revision guide sections 5 to 7",
+   "plan": [
+    {
+     "min": 8,
+     "what": "B1 Card sort and match: cell parts and their jobs.",
+     "who": "pairs"
+    },
+    {
+     "min": 5,
+     "what": "B2 Sequencing: using a microscope.",
+     "who": "pairs"
+    },
+    {
+     "min": 10,
+     "what": "B3 Dominoes: atoms and the periodic table.",
+     "who": "groups of 3"
+    },
+    {
+     "min": 7,
+     "what": "B4 Card sort: solids, liquids and gases, then changes of state.",
+     "who": "pairs"
+    },
+    {
+     "min": 8,
+     "what": "B5 Cells and chemistry check sheet, in silence.",
+     "who": "individual"
+    },
+    {
+     "min": 2,
+     "what": "Read out the B5 answers; students mark in green pen.",
+     "who": "class"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Physics: units, density, forces, energy and speed",
+   "guide": "Revision guide sections 8 to 13",
+   "plan": [
+    {
+     "min": 2,
+     "what": "Set up: groups of 3, hand out C1. Calculators allowed.",
+     "who": "class"
+    },
+    {
+     "min": 12,
+     "what": "C1 Tarsia: units, formulas and calculations.",
+     "who": "groups of 3"
+    },
+    {
+     "min": 10,
+     "what": "C2 Card sorts: scalar or vector; energy stores and transfers; balanced or unbalanced forces.",
+     "who": "pairs"
+    },
+    {
+     "min": 5,
+     "what": "C3 Graph match: distance-time and speed-time graphs.",
+     "who": "pairs"
+    },
+    {
+     "min": 9,
+     "what": "C4 Physics check sheet, in silence.",
+     "who": "individual"
+    },
+    {
+     "min": 2,
+     "what": "Read out the C4 answers; students mark in green pen.",
+     "who": "class"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Mixed revision: ready for Test 1",
+   "guide": "Revision guide sections 1 to 13",
+   "plan": [
+    {
+     "min": 8,
+     "what": "D1 Loop cards: I have, who has? Run it twice and try to beat the first time.",
+     "who": "whole class"
+    },
+    {
+     "min": 10,
+     "what": "D2 Dominoes: mixed key facts.",
+     "who": "groups of 3"
+    },
+    {
+     "min": 16,
+     "what": "D3 Test 1 warm-up: 16 marks in 16 minutes, in test conditions.",
+     "who": "individual"
+    },
+    {
+     "min": 4,
+     "what": "Mark D3 in green pen from the answers.",
+     "who": "class"
+    },
+    {
+     "min": 2,
+     "what": "D3 checklist: red, amber, green. Students choose what to revise tonight.",
+     "who": "individual"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "code": "A1",
+   "lesson": 1,
+   "kind": "tarsia",
+   "slug": "Tarsia_9A_key_words",
+   "title": "Tarsia: 9A key words",
+   "who": "groups of 3",
+   "min": 13,
+   "copies": "one set per group of 3",
+   "how": "Cut out the 16 triangles. Match each key word to its meaning along the edges. The finished puzzle is one large triangle with 4 rows. The outside edges are blank.",
+   "pairs": [
+    [
+     "variation",
+     "differences between living things"
+    ],
+    [
+     "species",
+     "a group that can breed to make fertile offspring"
+    ],
+    [
+     "abiotic factor",
+     "a non-living part of the environment"
+    ],
+    [
+     "biotic factor",
+     "a living part of the environment"
+    ],
+    [
+     "environmental variation",
+     "differences caused by the surroundings"
+    ],
+    [
+     "inherited variation",
+     "differences passed on from parents"
+    ],
+    [
+     "continuous variation",
+     "can have any value in a range"
+    ],
+    [
+     "discontinuous variation",
+     "has only a few set groups"
+    ],
+    [
+     "gene",
+     "a section of DNA that controls a characteristic"
+    ],
+    [
+     "gamete",
+     "a sex cell: a sperm cell or an egg cell"
+    ],
+    [
+     "fertilisation",
+     "a sperm cell and an egg cell join"
+    ],
+    [
+     "zygote",
+     "a fertilised egg cell"
+    ],
+    [
+     "adaptation",
+     "a feature that helps an organism survive"
+    ],
+    [
+     "competition",
+     "organisms need the same resources"
+    ],
+    [
+     "extinct",
+     "no members of the species are alive"
+    ],
+    [
+     "endangered",
+     "very few members of the species are left"
+    ],
+    [
+     "natural selection",
+     "the best adapted survive and reproduce"
+    ],
+    [
+     "evolution",
+     "a species changes over many generations"
+    ]
+   ]
+  },
+  {
+   "code": "A2",
+   "lesson": 1,
+   "kind": "sort",
+   "slug": "Card_sorts_variation",
+   "title": "Card sorts: variation",
+   "who": "pairs",
+   "min": 10,
+   "copies": "one set per pair (three sorts, one page each)",
+   "how": "Cut out the cards. Put the grey heading cards at the top of the desk, then sort the other cards under the correct heading.",
+   "sorts": [
+    {
+     "title": "Sort 1: abiotic or biotic?",
+     "headers": [
+      "Abiotic factor (non-living)",
+      "Biotic factor (living)"
+     ],
+     "cards": [
+      [
+       "soil pH",
+       0
+      ],
+      [
+       "wind speed",
+       0
+      ],
+      [
+       "rainfall",
+       0
+      ],
+      [
+       "mineral salts in the soil",
+       0
+      ],
+      [
+       "oxygen in pond water",
+       0
+      ],
+      [
+       "how salty the water is",
+       0
+      ],
+      [
+       "competition for food",
+       1
+      ],
+      [
+       "parasites",
+       1
+      ],
+      [
+       "insects that pollinate flowers",
+       1
+      ],
+      [
+       "animals that graze on the plants",
+       1
+      ],
+      [
+       "people cutting down trees",
+       1
+      ],
+      [
+       "weeds growing nearby",
+       1
+      ]
+     ]
+    },
+    {
+     "title": "Sort 2: inherited, environmental or both?",
+     "headers": [
+      "Inherited variation",
+      "Environmental variation",
+      "Both"
+     ],
+     "cards": [
+      [
+       "natural hair colour",
+       0
+      ],
+      [
+       "earlobes: attached or free",
+       0
+      ],
+      [
+       "dimples",
+       0
+      ],
+      [
+       "the colour of a pea flower",
+       0
+      ],
+      [
+       "a scar",
+       1
+      ],
+      [
+       "a tattoo",
+       1
+      ],
+      [
+       "the language you speak",
+       1
+      ],
+      [
+       "a pierced ear",
+       1
+      ],
+      [
+       "body mass",
+       2
+      ],
+      [
+       "skin colour",
+       2
+      ],
+      [
+       "how tall a tree grows",
+       2
+      ],
+      [
+       "how fast you can run",
+       2
+      ]
+     ]
+    },
+    {
+     "title": "Sort 3: continuous or discontinuous?",
+     "headers": [
+      "Continuous variation (any value in a range)",
+      "Discontinuous variation (set groups)"
+     ],
+     "cards": [
+      [
+       "body mass",
+       0
+      ],
+      [
+       "hand span",
+       0
+      ],
+      [
+       "foot length",
+       0
+      ],
+      [
+       "arm length",
+       0
+      ],
+      [
+       "the length of a leaf",
+       0
+      ],
+      [
+       "earlobes: attached or free",
+       1
+      ],
+      [
+       "dimples or no dimples",
+       1
+      ],
+      [
+       "pea seeds: round or wrinkled",
+       1
+      ],
+      [
+       "pea flowers: purple or white",
+       1
+      ],
+      [
+       "left-handed or right-handed",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "A3",
+   "lesson": 1,
+   "kind": "sequence",
+   "slug": "Sequence_natural_selection",
+   "title": "Sequencing: natural selection in giraffes",
+   "who": "pairs",
+   "min": 5,
+   "copies": "one set per pair",
+   "how": "Cut out the strips. Put them in the correct order to explain how giraffes came to have long necks. Then answer the extra question.",
+   "strips": [
+    "In a population of giraffes, some have longer necks than others. This variation is caused by their genes.",
+    "There is a drought. Few leaves are left on the low branches.",
+    "The giraffes compete for food.",
+    "Giraffes with longer necks can reach the leaves higher up, so they are more likely to survive.",
+    "The giraffes that survive reproduce.",
+    "They pass on the genes for a long neck to their offspring.",
+    "After many generations, most of the giraffes in the population have long necks."
+   ],
+   "extra": "Extra: A student writes, 'The giraffes stretched their necks to reach the leaves, so their babies were born with longer necks.' Explain why this is wrong.",
+   "extra_answer": "Stretching a neck does not change the genes, so it cannot be passed on. Giraffes that already had genes for a longer neck were more likely to survive and reproduce, so the population changed over many generations."
+  },
+  {
+   "code": "A4",
+   "lesson": 1,
+   "kind": "sheet",
+   "slug": "Check_sheet_biology",
+   "title": "Biology check",
+   "who": "individual",
+   "min": 8,
+   "copies": "one per student",
+   "how": "Work alone. Answer every question. You have 8 minutes.",
+   "questions": [
+    {
+     "q": "Give one abiotic factor that affects the plants in a pond.",
+     "marks": 1,
+     "lines": 1,
+     "answer": "Any one: amount of water, oxygen in the water, pH, mineral salts, how deep or cloudy the water is. Not a living thing."
+    },
+    {
+     "q": "A student has a scar on her knee. Is this inherited or environmental variation?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "environmental"
+    },
+    {
+     "q": "Complete the sentence. A characteristic that can have any value in a range shows ____________________ variation.",
+     "marks": 1,
+     "lines": 0,
+     "answer": "continuous"
+    },
+    {
+     "q": "In which part of a cell are the chromosomes found?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "the nucleus"
+    },
+    {
+     "q": "A human body cell has 46 chromosomes. How many chromosomes are there in a human egg cell?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "23"
+    },
+    {
+     "q": "What is a zygote?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "a fertilised egg cell (made when a sperm cell and an egg cell join)"
+    },
+    {
+     "q": "Polar bears have thick fur. Explain how this adaptation helps them to survive.",
+     "marks": 1,
+     "lines": 2,
+     "answer": "The fur traps heat (insulates), so the bear stays warm in a very cold place."
+    },
+    {
+     "q": "Give two reasons why a species can become extinct.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "Any two: habitat destroyed; hunted by people; a new predator or disease; cannot compete with a new species; climate change."
+    },
+    {
+     "q": "Name one way that scientists can protect an endangered species.",
+     "marks": 1,
+     "lines": 1,
+     "answer": "Any one: nature reserve, breeding programme, gene bank (seed bank), a ban on hunting."
+    },
+    {
+     "q": "In natural selection, which organisms are the most likely to survive?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "the ones that are best adapted to their environment"
+    },
+    {
+     "q": "Stretch and Challenge: A farmer sprays insects with an insecticide. Most die, but a few have genes that make them resistant. Explain what happens to the insect population if the farmer uses the same insecticide for many years.",
+     "marks": 3,
+     "lines": 4,
+     "answer": "The resistant insects survive and the others die (1). The survivors reproduce and pass on the genes for resistance (1). After many generations most of the insects are resistant, so the insecticide stops working (1)."
+    }
+   ]
+  },
+  {
+   "code": "B1",
+   "lesson": 2,
+   "kind": "sort",
+   "slug": "Card_sort_cells",
+   "title": "Card sort and match: cells",
+   "who": "pairs",
+   "min": 8,
+   "copies": "one set per pair",
+   "how": "Cut out the cards. First sort the seven cell parts (bold) under the two grey headings. Then match each cell part to its job.",
+   "sorts": [
+    {
+     "title": "Cell parts and their jobs",
+     "headers": [
+      "Found in animal cells and plant cells",
+      "Found in plant cells only"
+     ],
+     "cards": [
+      [
+       "nucleus",
+       0
+      ],
+      [
+       "cytoplasm",
+       0
+      ],
+      [
+       "cell membrane",
+       0
+      ],
+      [
+       "mitochondria",
+       0
+      ],
+      [
+       "cell wall",
+       1
+      ],
+      [
+       "chloroplasts",
+       1
+      ],
+      [
+       "large vacuole",
+       1
+      ]
+     ],
+     "bold_cards": true,
+     "match": [
+      [
+       "nucleus",
+       "controls the cell and holds the genetic information"
+      ],
+      [
+       "cytoplasm",
+       "a jelly where the cell's chemical reactions happen"
+      ],
+      [
+       "cell membrane",
+       "controls what goes into and out of the cell"
+      ],
+      [
+       "mitochondria",
+       "where respiration releases energy"
+      ],
+      [
+       "cell wall",
+       "made of cellulose; supports the cell"
+      ],
+      [
+       "chloroplasts",
+       "trap light for photosynthesis"
+      ],
+      [
+       "large vacuole",
+       "full of cell sap; keeps the cell firm"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "B2",
+   "lesson": 2,
+   "kind": "sequence",
+   "slug": "Sequence_microscope",
+   "title": "Sequencing: using a microscope",
+   "who": "pairs",
+   "min": 5,
+   "copies": "one set per pair",
+   "how": "Cut out the strips. Put them in the correct order to show how to set up a light microscope. Then answer the extra question.",
+   "strips": [
+    "Turn the objective lenses so that the lowest power lens is over the stage.",
+    "Put the slide on the stage and hold it in place with the clips.",
+    "Look from the side. Turn the coarse focus knob until the lens is just above the slide.",
+    "Look through the eyepiece lens.",
+    "Turn the coarse focus knob slowly, moving the lens away from the slide, until you can see the specimen.",
+    "Turn the fine focus knob to make the image sharp.",
+    "To see more detail, change to a higher power objective lens and use the fine focus knob only."
+   ],
+   "extra": "Extra: A microscope has a x10 eyepiece lens. Its objective lenses are x10 and x40. Calculate the two total magnifications.",
+   "extra_answer": "10 x 10 = x100 and 10 x 40 = x400.",
+   "cn_map": {
+    "slide": "载玻片",
+    "stage": "载物台"
+   }
+  },
+  {
+   "code": "B3",
+   "lesson": 2,
+   "kind": "dominoes",
+   "slug": "Dominoes_atoms",
+   "title": "Dominoes: atoms and the periodic table",
+   "who": "groups of 3",
+   "min": 10,
+   "copies": "one set per group of 3",
+   "how": "Cut out the 20 dominoes. Begin with the START domino. Find the domino whose left side answers the question on the right side. Carry on until the chain joins back to START.",
+   "pairs": [
+    [
+     "the charge on a proton",
+     "+1"
+    ],
+    [
+     "the charge on an electron",
+     "-1"
+    ],
+    [
+     "the charge on a neutron",
+     "0"
+    ],
+    [
+     "where the protons and neutrons are",
+     "in the nucleus"
+    ],
+    [
+     "where the electrons are",
+     "in shells around the nucleus"
+    ],
+    [
+     "atomic number",
+     "the number of protons in an atom"
+    ],
+    [
+     "mass number",
+     "protons + neutrons"
+    ],
+    [
+     "how to find the number of neutrons",
+     "mass number - atomic number"
+    ],
+    [
+     "the most electrons the first shell can hold",
+     "2"
+    ],
+    [
+     "the most electrons the second shell can hold",
+     "8"
+    ],
+    [
+     "electron configuration of carbon (atomic number 6)",
+     "2,4"
+    ],
+    [
+     "electron configuration of magnesium (atomic number 12)",
+     "2,8,2"
+    ],
+    [
+     "neutrons in an atom with atomic number 13 and mass number 27",
+     "14"
+    ],
+    [
+     "a column in the periodic table",
+     "a group"
+    ],
+    [
+     "a row in the periodic table",
+     "a period"
+    ],
+    [
+     "what the group number tells you",
+     "the number of outer electrons"
+    ],
+    [
+     "what the period number tells you",
+     "the number of electron shells"
+    ],
+    [
+     "the name of group 1",
+     "the alkali metals"
+    ],
+    [
+     "the name of group 7",
+     "the halogens"
+    ],
+    [
+     "the name of group 0",
+     "the noble gases"
+    ]
+   ],
+   "cn_map": {
+    "nucleus": "原子核",
+    "group": "族",
+    "period": "周期",
+    "charge": "电荷"
+   }
+  },
+  {
+   "code": "B4",
+   "lesson": 2,
+   "kind": "sort",
+   "slug": "Card_sort_states_of_matter",
+   "title": "Card sort: states of matter",
+   "who": "pairs",
+   "min": 7,
+   "copies": "one set per pair (two pages)",
+   "how": "Cut out the cards. Put the grey heading cards at the top of the desk, then sort the other cards under the correct heading.",
+   "sorts": [
+    {
+     "title": "Sort 1: solid, liquid or gas?",
+     "headers": [
+      "Solid",
+      "Liquid",
+      "Gas"
+     ],
+     "cards": [
+      [
+       "particles close together in a regular pattern",
+       0
+      ],
+      [
+       "particles vibrate about fixed positions",
+       0
+      ],
+      [
+       "fixed shape and fixed volume",
+       0
+      ],
+      [
+       "cannot flow",
+       0
+      ],
+      [
+       "an iron nail at room temperature",
+       0
+      ],
+      [
+       "particles close together with no pattern",
+       1
+      ],
+      [
+       "particles slide past each other",
+       1
+      ],
+      [
+       "fixed volume, but takes the shape of its container",
+       1
+      ],
+      [
+       "can flow, but cannot be compressed",
+       1
+      ],
+      [
+       "cooking oil at room temperature",
+       1
+      ],
+      [
+       "particles far apart",
+       2
+      ],
+      [
+       "particles move quickly in all directions",
+       2
+      ],
+      [
+       "fills its container",
+       2
+      ],
+      [
+       "can be compressed (squashed)",
+       2
+      ],
+      [
+       "oxygen at room temperature",
+       2
+      ]
+     ]
+    },
+    {
+     "title": "Sort 2: changes of state",
+     "headers": [
+      "Melting",
+      "Evaporating or boiling",
+      "Condensing",
+      "Freezing"
+     ],
+     "cards": [
+      [
+       "solid to liquid",
+       0
+      ],
+      [
+       "an ice cube turns to water",
+       0
+      ],
+      [
+       "liquid to gas",
+       1
+      ],
+      [
+       "a puddle dries up in the sun",
+       1
+      ],
+      [
+       "gas to liquid",
+       2
+      ],
+      [
+       "water drops form on a cold window",
+       2
+      ],
+      [
+       "liquid to solid",
+       3
+      ],
+      [
+       "water turns to ice",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "B5",
+   "lesson": 2,
+   "kind": "sheet",
+   "slug": "Check_sheet_cells_and_chemistry",
+   "title": "Cells and chemistry check",
+   "who": "individual",
+   "min": 8,
+   "copies": "one per student",
+   "how": "Work alone. Answer every question. You have 8 minutes.",
+   "questions": [
+    {
+     "q": "Name two parts that are found in plant cells but not in animal cells.",
+     "marks": 2,
+     "lines": 1,
+     "answer": "Any two: cell wall, chloroplasts, large vacuole."
+    },
+    {
+     "q": "What is the job of the cell membrane?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "It controls what goes into and out of the cell."
+    },
+    {
+     "q": "A microscope has a x10 eyepiece lens and a x40 objective lens. Calculate the total magnification.",
+     "marks": 1,
+     "lines": 1,
+     "answer": "10 x 40 = x400"
+    },
+    {
+     "q": "Describe how the particles move in a liquid.",
+     "marks": 1,
+     "lines": 1,
+     "answer": "They slide (move) past each other."
+    },
+    {
+     "q": "Name the change of state when a liquid becomes a solid.",
+     "marks": 1,
+     "lines": 1,
+     "answer": "freezing"
+    },
+    {
+     "q": "Complete the table.",
+     "marks": 3,
+     "lines": 0,
+     "table": {
+      "headers": [
+       "Element",
+       "Atomic number",
+       "Mass number",
+       "Protons",
+       "Neutrons",
+       "Electrons"
+      ],
+      "rows": [
+       [
+        "lithium",
+        "3",
+        "7",
+        "",
+        "",
+        ""
+       ],
+       [
+        "aluminium",
+        "13",
+        "27",
+        "",
+        "",
+        ""
+       ],
+       [
+        "calcium",
+        "20",
+        "40",
+        "",
+        "",
+        ""
+       ]
+      ]
+     },
+     "answer": "lithium 3, 4, 3; aluminium 13, 14, 13; calcium 20, 20, 20. One mark for each correct row."
+    },
+    {
+     "q": "Write the electron configuration of silicon (atomic number 14).",
+     "marks": 1,
+     "lines": 1,
+     "answer": "2,8,4"
+    },
+    {
+     "q": "Oxygen has the electron configuration 2,6. Which group of the periodic table is it in? Give a reason.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "Group 6 (1), because it has six electrons in its outer shell (1)."
+    },
+    {
+     "q": "Stretch and Challenge: Neon (atomic number 10) and argon (atomic number 18) are both in group 0. Write the electron configuration of each. Explain why they are in the same group.",
+     "marks": 3,
+     "lines": 3,
+     "answer": "Neon 2,8 (1); argon 2,8,8 (1). Both have a full outer shell (1)."
+    }
+   ]
+  },
+  {
+   "code": "C1",
+   "lesson": 3,
+   "kind": "tarsia",
+   "slug": "Tarsia_physics_units_and_calculations",
+   "title": "Tarsia: units, formulas and calculations",
+   "who": "groups of 3",
+   "min": 12,
+   "copies": "one set per group of 3",
+   "how": "Cut out the 16 triangles. Match each question to its answer along the edges. The finished puzzle is one large triangle with 4 rows. The outside edges are blank. You may use a calculator.",
+   "pairs": [
+    [
+     "SI unit of mass",
+     "kilogram (kg)"
+    ],
+    [
+     "SI unit of time",
+     "second (s)"
+    ],
+    [
+     "SI unit of length",
+     "metre (m)"
+    ],
+    [
+     "SI unit of volume",
+     "cubic metre (m³)"
+    ],
+    [
+     "unit of force",
+     "newton (N)"
+    ],
+    [
+     "unit of energy",
+     "joule (J)"
+    ],
+    [
+     "unit of speed",
+     "metres per second (m/s)"
+    ],
+    [
+     "density =",
+     "mass ÷ volume"
+    ],
+    [
+     "speed =",
+     "distance ÷ time"
+    ],
+    [
+     "efficiency =",
+     "useful energy ÷ total energy"
+    ],
+    [
+     "1 km =",
+     "1000 m"
+    ],
+    [
+     "1 kg =",
+     "1000 g"
+    ],
+    [
+     "speed: 100 m in 20 s",
+     "5 m/s"
+    ],
+    [
+     "speed: 150 m in 10 s",
+     "15 m/s"
+    ],
+    [
+     "density: 60 g, 20 cm³",
+     "3 g/cm³"
+    ],
+    [
+     "density: 40 g, 80 cm³",
+     "0.5 g/cm³"
+    ],
+    [
+     "distance: 4 m/s for 10 s",
+     "40 m"
+    ],
+    [
+     "mass: 2 g/cm³, 9 cm³",
+     "18 g"
+    ]
+   ]
+  },
+  {
+   "code": "C2",
+   "lesson": 3,
+   "kind": "sort",
+   "slug": "Card_sorts_physics",
+   "title": "Card sorts: physics",
+   "who": "pairs",
+   "min": 10,
+   "copies": "one set per pair (three sorts, one page each)",
+   "how": "Cut out the cards. Put the grey heading cards at the top of the desk, then sort the other cards under the correct heading.",
+   "sorts": [
+    {
+     "title": "Sort 1: scalar or vector?",
+     "headers": [
+      "Scalar: size only",
+      "Vector: size and direction"
+     ],
+     "cards": [
+      [
+       "distance",
+       0
+      ],
+      [
+       "speed",
+       0
+      ],
+      [
+       "mass",
+       0
+      ],
+      [
+       "time",
+       0
+      ],
+      [
+       "energy",
+       0
+      ],
+      [
+       "temperature",
+       0
+      ],
+      [
+       "30 km",
+       0
+      ],
+      [
+       "displacement",
+       1
+      ],
+      [
+       "velocity",
+       1
+      ],
+      [
+       "weight",
+       1
+      ],
+      [
+       "force",
+       1
+      ],
+      [
+       "acceleration",
+       1
+      ],
+      [
+       "30 km to the east",
+       1
+      ]
+     ]
+    },
+    {
+     "title": "Sort 2: energy store or energy transfer?",
+     "how": "Sort the bold cards under the two grey headings. Then match each example to its energy store.",
+     "headers": [
+      "Energy store",
+      "Way of transferring energy"
+     ],
+     "cards": [
+      [
+       "chemical energy",
+       0
+      ],
+      [
+       "kinetic energy",
+       0
+      ],
+      [
+       "gravitational potential energy",
+       0
+      ],
+      [
+       "elastic potential (strain) energy",
+       0
+      ],
+      [
+       "thermal energy",
+       0
+      ],
+      [
+       "nuclear energy",
+       0
+      ],
+      [
+       "heating",
+       1
+      ],
+      [
+       "light",
+       1
+      ],
+      [
+       "sound",
+       1
+      ],
+      [
+       "electricity",
+       1
+      ],
+      [
+       "forces",
+       1
+      ]
+     ],
+     "bold_cards": true,
+     "match": [
+      [
+       "chemical energy",
+       "food, fuel and batteries"
+      ],
+      [
+       "kinetic energy",
+       "a moving car"
+      ],
+      [
+       "gravitational potential energy",
+       "water behind a high dam"
+      ],
+      [
+       "elastic potential (strain) energy",
+       "a stretched bow"
+      ],
+      [
+       "thermal energy",
+       "a cup of hot water"
+      ]
+     ]
+    },
+    {
+     "title": "Sort 3: balanced or unbalanced forces?",
+     "headers": [
+      "Balanced forces",
+      "Unbalanced forces"
+     ],
+     "cards": [
+      [
+       "a book resting on a table",
+       0
+      ],
+      [
+       "a car travelling at a steady 50 km/h on a straight road",
+       0
+      ],
+      [
+       "a boat floating still on a lake",
+       0
+      ],
+      [
+       "a cyclist at a constant speed in a straight line",
+       0
+      ],
+      [
+       "a lamp hanging from the ceiling",
+       0
+      ],
+      [
+       "a car pulling away from traffic lights",
+       1
+      ],
+      [
+       "a ball slowing down as it rolls across grass",
+       1
+      ],
+      [
+       "a rocket speeding up after launch",
+       1
+      ],
+      [
+       "a car turning a corner",
+       1
+      ],
+      [
+       "an apple just starting to fall from a tree",
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "code": "C3",
+   "lesson": 3,
+   "kind": "graphs",
+   "slug": "Graph_match",
+   "title": "Graph match: distance-time and speed-time graphs",
+   "who": "pairs",
+   "min": 5,
+   "copies": "one set per pair (two pages)",
+   "how": "Cut out the 9 graph cards and the 9 description cards. Match each graph to its description. Check the label on the vertical axis first: distance or speed?",
+   "pairs": [
+    {
+     "y": "distance",
+     "pts": [
+      [
+       0,
+       0.5
+      ],
+      [
+       1,
+       0.5
+      ]
+     ],
+     "text": "stationary (not moving)"
+    },
+    {
+     "y": "distance",
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.3
+      ]
+     ],
+     "text": "moving at a slow constant speed"
+    },
+    {
+     "y": "distance",
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.95
+      ]
+     ],
+     "text": "moving at a fast constant speed"
+    },
+    {
+     "y": "distance",
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       0.7
+      ],
+      [
+       1,
+       0.7
+      ]
+     ],
+     "text": "moves at a constant speed, then stops"
+    },
+    {
+     "y": "distance",
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       0.4,
+       0.3
+      ],
+      [
+       0.65,
+       0.3
+      ],
+      [
+       1,
+       0.95
+      ]
+     ],
+     "text": "moves, stops for a rest, then moves faster"
+    },
+    {
+     "y": "distance",
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       0.5,
+       0.8
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "text": "moves away, then comes back to the start"
+    },
+    {
+     "y": "speed",
+     "pts": [
+      [
+       0,
+       0.5
+      ],
+      [
+       1,
+       0.5
+      ]
+     ],
+     "text": "travels at the same speed all the time"
+    },
+    {
+     "y": "speed",
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0.9
+      ]
+     ],
+     "text": "accelerating (speeding up)"
+    },
+    {
+     "y": "speed",
+     "pts": [
+      [
+       0,
+       0.9
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "text": "decelerating (slowing down) until it stops"
+    }
+   ]
+  },
+  {
+   "code": "C4",
+   "lesson": 3,
+   "kind": "sheet",
+   "slug": "Check_sheet_physics",
+   "title": "Physics check",
+   "who": "individual",
+   "min": 9,
+   "copies": "one per student",
+   "how": "Work alone. Answer every question. Show your working. You may use a calculator. You have 9 minutes.",
+   "questions": [
+    {
+     "q": "Name the instrument used to measure the volume of a liquid.",
+     "marks": 1,
+     "lines": 1,
+     "answer": "a measuring cylinder"
+    },
+    {
+     "q": "A block has a mass of 54 g and a volume of 20 cm³. Calculate its density.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "density = mass ÷ volume = 54 ÷ 20 (1) = 2.7 g/cm³ (1)"
+    },
+    {
+     "q": "Water has a density of 1.0 g/cm³. A piece of wood has a density of 0.6 g/cm³. Does the wood float or sink in water? Give a reason.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "It floats (1) because its density is less than the density of water (1)."
+    },
+    {
+     "q": "Circle the vector:      mass      speed      force      time",
+     "marks": 1,
+     "lines": 0,
+     "answer": "force"
+    },
+    {
+     "q": "A car travels at a steady speed along a straight road. Are the forces on the car balanced or unbalanced?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "balanced"
+    },
+    {
+     "q": "Name two energy stores.",
+     "marks": 2,
+     "lines": 1,
+     "answer": "Any two: chemical, kinetic, gravitational potential, elastic potential (strain), thermal, nuclear."
+    },
+    {
+     "q": "A lamp is supplied with 50 J of energy. It transfers 10 J as light. The rest is wasted. (a) How much energy is wasted? (b) Calculate the efficiency of the lamp.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "(a) 50 - 10 = 40 J (1). (b) 10 ÷ 50 = 0.2, or 20% (1)."
+    },
+    {
+     "q": "A runner travels 400 m in 80 s. Calculate the mean speed.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "speed = distance ÷ time = 400 ÷ 80 (1) = 5 m/s (1)"
+    },
+    {
+     "q": "What does a horizontal line on a distance-time graph show?",
+     "marks": 1,
+     "lines": 1,
+     "answer": "The object is stationary (not moving)."
+    },
+    {
+     "q": "Stretch and Challenge: A stone has a mass of 120 g. It is lowered into a measuring cylinder of water. The water level rises from 50 cm³ to 90 cm³. Calculate the density of the stone.",
+     "marks": 3,
+     "lines": 3,
+     "answer": "volume = 90 - 50 = 40 cm³ (1); density = 120 ÷ 40 (1) = 3 g/cm³ (1)"
+    }
+   ]
+  },
+  {
+   "code": "D1",
+   "lesson": 4,
+   "kind": "loop",
+   "slug": "Loop_cards_mixed",
+   "title": "Loop cards: I have, who has?",
+   "who": "whole class",
+   "min": 8,
+   "copies": "one set for the class (30 cards)",
+   "how": "Cut out the 30 cards and give out all of them (some students may need two). Anyone starts by reading their 'Who has' question. The student with the answer reads 'I have ...', then their own question. The loop ends when it returns to the first student.",
+   "pairs": [
+    [
+     "the word for differences between living things",
+     "variation"
+    ],
+    [
+     "a non-living factor in the environment",
+     "an abiotic factor"
+    ],
+    [
+     "the part of a cell that holds the chromosomes",
+     "the nucleus"
+    ],
+    [
+     "the joining of a sperm cell and an egg cell",
+     "fertilisation"
+    ],
+    [
+     "a feature that helps an organism to survive",
+     "an adaptation"
+    ],
+    [
+     "the word for a species with no living members",
+     "extinct"
+    ],
+    [
+     "the process in which the best adapted survive and reproduce",
+     "natural selection"
+    ],
+    [
+     "the green parts of a plant cell that trap light",
+     "chloroplasts"
+    ],
+    [
+     "the part that supports a plant cell",
+     "the cell wall"
+    ],
+    [
+     "eyepiece magnification x objective magnification",
+     "total magnification"
+    ],
+    [
+     "the state with particles in a regular pattern",
+     "a solid"
+    ],
+    [
+     "the state that can be compressed",
+     "a gas"
+    ],
+    [
+     "the change from liquid to gas",
+     "evaporating"
+    ],
+    [
+     "the change from gas to liquid",
+     "condensing"
+    ],
+    [
+     "the particle with a positive charge",
+     "a proton"
+    ],
+    [
+     "the particle with no charge",
+     "a neutron"
+    ],
+    [
+     "the particle found in shells around the nucleus",
+     "an electron"
+    ],
+    [
+     "the number of protons in an atom",
+     "the atomic number"
+    ],
+    [
+     "the columns of the periodic table",
+     "groups"
+    ],
+    [
+     "mass ÷ volume",
+     "density"
+    ],
+    [
+     "distance ÷ time",
+     "speed"
+    ],
+    [
+     "the unit of force",
+     "the newton"
+    ],
+    [
+     "a quantity with size and direction",
+     "a vector"
+    ],
+    [
+     "the energy store of a moving object",
+     "kinetic energy"
+    ],
+    [
+     "forces that are equal in size and opposite in direction",
+     "balanced forces"
+    ],
+    [
+     "the force that slows things moving through the air",
+     "air resistance"
+    ],
+    [
+     "the law that says energy cannot be created or destroyed",
+     "the law of conservation of energy"
+    ],
+    [
+     "useful energy ÷ total energy",
+     "efficiency"
+    ],
+    [
+     "the word for 'not moving'",
+     "stationary"
+    ],
+    [
+     "the instrument for measuring the volume of a liquid",
+     "a measuring cylinder"
+    ]
+   ]
+  },
+  {
+   "code": "D2",
+   "lesson": 4,
+   "kind": "dominoes",
+   "slug": "Dominoes_mixed",
+   "title": "Dominoes: mixed key facts",
+   "who": "groups of 3",
+   "min": 10,
+   "copies": "one set per group of 3",
+   "how": "Cut out the 20 dominoes. Begin with the START domino. Find the domino whose left side answers the question on the right side. Carry on until the chain joins back to START.",
+   "pairs": [
+    [
+     "a factor caused by living things",
+     "a biotic factor"
+    ],
+    [
+     "variation with only a few set groups",
+     "discontinuous variation"
+    ],
+    [
+     "a section of DNA",
+     "a gene"
+    ],
+    [
+     "a sex cell",
+     "a gamete"
+    ],
+    [
+     "a fertilised egg cell",
+     "a zygote"
+    ],
+    [
+     "very few members of the species are left",
+     "endangered"
+    ],
+    [
+     "a species changes over many generations",
+     "evolution"
+    ],
+    [
+     "controls what goes into and out of a cell",
+     "the cell membrane"
+    ],
+    [
+     "where respiration happens in a cell",
+     "mitochondria"
+    ],
+    [
+     "x10 eyepiece lens and x40 objective lens",
+     "x400"
+    ],
+    [
+     "solid to liquid",
+     "melting"
+    ],
+    [
+     "liquid to solid",
+     "freezing"
+    ],
+    [
+     "particles far apart, moving quickly",
+     "a gas"
+    ],
+    [
+     "protons + neutrons",
+     "the mass number"
+    ],
+    [
+     "electron configuration of oxygen (atomic number 8)",
+     "2,6"
+    ],
+    [
+     "the rows of the periodic table",
+     "periods"
+    ],
+    [
+     "density: 60 g, 30 cm³",
+     "2 g/cm³"
+    ],
+    [
+     "speed: 200 m in 40 s",
+     "5 m/s"
+    ],
+    [
+     "a quantity with size only",
+     "a scalar"
+    ],
+    [
+     "the unit of energy",
+     "the joule (J)"
+    ]
+   ]
+  },
+  {
+   "code": "D3",
+   "lesson": 4,
+   "kind": "sheet",
+   "slug": "Test_1_warm_up",
+   "title": "Test 1 warm-up",
+   "who": "individual",
+   "min": 16,
+   "copies": "one per student",
+   "how": "Work alone, in silence. 16 marks in 16 minutes: about one minute per mark. Show your working. You may use a calculator.",
+   "questions": [
+    {
+     "q": "Give one biotic factor that affects the rabbits living in a field.",
+     "marks": 1,
+     "lines": 1,
+     "answer": "Any one: predators (e.g. foxes), disease, competition for food, the amount of grass, parasites."
+    },
+    {
+     "q": "State two differences between an animal cell and a plant cell.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "Any two: a plant cell has a cell wall; chloroplasts; a large vacuole. The animal cell has none of these."
+    },
+    {
+     "q": "Explain why a brother and a sister do not look exactly the same.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "Each gamete (sperm cell and egg cell) carries different genetic information (1), so each child inherits a different mix of genes from the parents (1). Accept: their environments are also different."
+    },
+    {
+     "q": "Explain why natural selection can only happen if there is variation in a population.",
+     "marks": 2,
+     "lines": 3,
+     "answer": "If all the organisms were the same, none would be better adapted than the others (1), so none would be more likely to survive, reproduce and pass on their genes (1)."
+    },
+    {
+     "q": "Describe the arrangement and the movement of the particles in a gas.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "Far apart, with no pattern (1). They move quickly in all directions (1)."
+    },
+    {
+     "q": "Phosphorus has atomic number 15 and mass number 31. (a) How many protons does it have? (b) How many neutrons? (c) Write its electron configuration.",
+     "marks": 3,
+     "lines": 3,
+     "answer": "(a) 15 (1). (b) 31 - 15 = 16 (1). (c) 2,8,5 (1)."
+    },
+    {
+     "q": "A metal block has a mass of 90 g and a volume of 30 cm³. Calculate its density.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "density = mass ÷ volume = 90 ÷ 30 (1) = 3 g/cm³ (1)"
+    },
+    {
+     "q": "A bus travels 600 m in 60 s. Calculate its mean speed.",
+     "marks": 2,
+     "lines": 2,
+     "answer": "speed = distance ÷ time = 600 ÷ 60 (1) = 10 m/s (1)"
+    }
+   ],
+   "checklist": {
+    "title": "How ready am I? Tick red, amber or green for each line, then revise the reds first.",
+    "items": [
+     [
+      "I can sort factors into abiotic and biotic, and variation into inherited and environmental.",
+      "1"
+     ],
+     [
+      "I can explain how offspring inherit genes from both parents.",
+      "2"
+     ],
+     [
+      "I can give reasons for extinction and ways to protect species.",
+      "3"
+     ],
+     [
+      "I can explain natural selection in steps.",
+      "4"
+     ],
+     [
+      "I can name cell parts and their jobs, use a microscope and calculate magnification.",
+      "5"
+     ],
+     [
+      "I can describe the particles in solids, liquids and gases and name the changes of state.",
+      "6"
+     ],
+     [
+      "I can work out protons, neutrons, electrons and electron configuration, and use the periodic table.",
+      "7"
+     ],
+     [
+      "I can choose measuring instruments and use SI units.",
+      "8, 10"
+     ],
+     [
+      "I can calculate density and say whether something floats or sinks.",
+      "9"
+     ],
+     [
+      "I can sort scalars and vectors, and say when forces are balanced.",
+      "10, 11"
+     ],
+     [
+      "I can name energy stores and transfers and state the law of conservation of energy.",
+      "12"
+     ],
+     [
+      "I can calculate speed and read a distance-time graph.",
+      "13"
+     ]
+    ]
+   }
+  }
+ ]
+}

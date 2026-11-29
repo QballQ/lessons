@@ -4,6 +4,7 @@ Outputs (all from source/content/*.json, image_register.json and glossary_cn.jso
   00_Teaching_Plan/Y9_Biology_Teaching_Plan.docx and .md   (scheme of work for 9A, 9B, 9C)
   9X_.../9X_Teacher_Guide.docx and .md                       (lesson plans, speaker notes and answer keys, one per unit)
   00_Revision/<id>.pptx and .pdf                                (revision lesson slides, from source/revision_slides/*.json)
+  00_Revision/<id>/ English, Chinese_support, teacher guide     (printable revision activities, from source/revision_activities/*.json)
   images/Image_Register.md and images/Image_Check_Sheet.pdf  (every picture with its source and licence, with a box to tick after checking it on the classroom screen)
 Run: python3 build_docs.py
 """
@@ -339,6 +340,22 @@ def revision_slides():
             subprocess.run([sys.executable, soffice, '--headless', '--convert-to', 'pdf', '--outdir', out_dir, pptx], text=True, capture_output=True)
         print('revision slides', did)
 
+def activities_docs():
+    """Printable revision activities: source/revision_activities/*.json -> 00_Revision/<id>/ (English and Chinese_support PDFs, the
+    teacher guide with answers, and one combined PDF for each language). Built by build_activities.js with Playwright."""
+    import subprocess, glob, json
+    from pypdf import PdfWriter
+    for src in sorted(glob.glob(os.path.join(HERE, 'revision_activities', '*.json'))):
+        aid = json.load(open(src, encoding='utf-8'))['id']
+        r = subprocess.run(['node', os.path.join(HERE, 'build_activities.js'), src], text=True, capture_output=True)
+        if r.returncode != 0: print(r.stdout[-2000:], r.stderr[-2000:]); raise SystemExit('activities failed: ' + src)
+        out_dir = os.path.join(ROOT, '00_Revision', aid)
+        for folder, name in [('English', aid + '_All_English.pdf'), ('Chinese_support', aid + '_All_CN.pdf')]:
+            w = PdfWriter()
+            for f in sorted(glob.glob(os.path.join(out_dir, folder, '*.pdf'))): w.append(f)
+            w.write(os.path.join(out_dir, name)); w.close()
+        print('revision activities', aid)
+
 def assessment_docs():
     """Test papers: source/assessment/*.json -> 00_Assessment/<id>.docx and .pdf, the _CN paper and the _Mark_Scheme."""
     import subprocess, sys, glob, json
@@ -426,6 +443,7 @@ def main():
     image_docs(lessons)
     revision_docs()
     revision_slides()
+    activities_docs()
     assessment_docs()
     lesson_notes_docs()
 
