@@ -371,6 +371,20 @@ def assessment_docs():
             if r.stderr.strip(): print(r.stderr.strip())
             if os.path.exists(soffice):
                 subprocess.run([sys.executable, soffice, '--headless', '--convert-to', 'pdf', '--outdir', out_dir, docx], text=True, capture_output=True)
+        cover = json.load(open(src, encoding='utf-8')).get('cover')
+        if cover and os.path.exists(soffice):
+            # the paper behind the school's own cover page: built without the running header and page numbers, then joined to the cover
+            import tempfile
+            from pypdf import PdfReader, PdfWriter
+            for suffix, flags in [('', []), ('_CN', ['--cn'])]:
+                with tempfile.TemporaryDirectory() as tmp:
+                    docx = os.path.join(tmp, 'plain.docx')
+                    r = subprocess.run(['node', os.path.join(HERE, 'build_exam.js'), src, docx, '--plain'] + flags, text=True, capture_output=True)
+                    if r.returncode != 0: print(r.stdout[-2000:], r.stderr[-2000:]); raise SystemExit('test paper (plain) failed: ' + src)
+                    subprocess.run([sys.executable, soffice, '--headless', '--convert-to', 'pdf', '--outdir', tmp, docx], text=True, capture_output=True)
+                    w = PdfWriter(); w.append(os.path.join(src_dir, cover['pdf'])); w.append(os.path.join(tmp, 'plain.pdf'))
+                    w.write(os.path.join(out_dir, cover['output'] + suffix + '.pdf')); w.close()
+            print('test paper with cover', cover['output'])
         print('test paper', tid)
 
 def lesson_notes_docs():

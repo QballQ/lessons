@@ -12,6 +12,11 @@
   "The last question in each part is harder (Stretch and Challenge). Answer the other questions in that part first.",
   "Write your answers in the spaces on this paper. The marks for each part of a question are shown in brackets, for example [2]."
  ],
+ "cover": {
+  "note": "The school's cover page (HIKSVS, Michaelmas Term, Year 9 Science Review 2026), supplied by the teacher on 30 November 2026. The paper is also built without its running header and page numbers and joined to this cover.",
+  "pdf": "cover/Y9_Science_Term_1_cover.pdf",
+  "output": "Y9_Science_Term_1_QP"
+ },
  "keywords": [
   {
    "en": "abiotic factor",
@@ -476,7 +481,7 @@
    "title": "Part 3: Physics",
    "subject": "physics",
    "minutes": 16,
-   "intro": "Questions 10 to 14 are Core. Question 15 is Stretch and Challenge. Most of these questions come from the physics revision guide.",
+   "intro": "Questions 10 to 14 are Core. Question 15 is Stretch and Challenge.",
    "questions": [
     {
      "title": "Units",

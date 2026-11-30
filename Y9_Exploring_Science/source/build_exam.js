@@ -1,5 +1,5 @@
 /* Build a test paper (.docx, greyscale A4 portrait) and its mark scheme from an assessment content JSON.
-   Usage: node build_exam.js assessment/test_1.json out.docx [--cn] [--mark-scheme]
+   Usage: node build_exam.js assessment/test_1.json out.docx [--cn] [--mark-scheme] [--plain]
    The paper: front block (name, class, date, score; instructions; on the CN version the key words with 中文 and the
    command words glossed), then the sections (e.g. Section A: Core, Section B: Stretch and Challenge, each question
    tagged with its tier) with numbered questions, lettered parts and answer spaces: ruled lines, tick boxes,
@@ -252,7 +252,7 @@ function buildMarkScheme(ex) {
   if (total !== ex.total_marks) console.warn(`WARNING: parts add up to ${total} marks but total_marks is ${ex.total_marks}`);
   return children;
 }
-function build(ex, outFile, cn, markScheme) {
+function build(ex, outFile, cn, markScheme, plain) {
   const children = markScheme ? buildMarkScheme(ex) : buildPaper(ex, cn);
   const header = new Header({ children: [new Paragraph({ tabStops: [{ type: TabStopType.RIGHT, position: CW }], children: [run(`${ex.title} · ${ex.level}${markScheme ? ' · Mark scheme' : ''}${isDraft(ex) ? ' · DRAFT' : ''}`, { size: 16, color: MID }), run(`\t${ex.time_minutes} minutes · ${ex.total_marks} marks${cn ? '  ·  中文关键词' : ''}`, { size: 16, color: MID })], spacing: { after: 0 }, border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: '999999', space: 2 } } })] });
   const footer = new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [run('Page ', { size: 16, color: MID }), new TextRun({ children: [PageNumber.CURRENT], font: FONT, size: 16, color: MID }), run(' of ', { size: 16, color: MID }), new TextRun({ children: [PageNumber.TOTAL_PAGES], font: FONT, size: 16, color: MID })], spacing: { after: 0 } })] });
@@ -260,18 +260,19 @@ function build(ex, outFile, cn, markScheme) {
     creator: 'Year 9 Science', title: `${ex.title} ${ex.level}${markScheme ? ' mark scheme' : ''}${cn ? ' (CN)' : ''}`,
     styles: { default: { document: { run: { font: FONT, size: BODY } } } },
     sections: [{ properties: { page: { size: { width: PAGE_W, height: PAGE_H }, margin: { top: MARGIN, bottom: MARGIN, left: MARGIN, right: MARGIN, header: 450, footer: 450 } } },
-      headers: { default: header }, footers: { default: footer }, children }],
+      // plain: no running header or page numbers, for the copy that goes behind the school's own cover page
+      headers: { default: plain ? new Header({ children: [new Paragraph({ children: [run(' ', { size: 16 })] })] }) : header }, footers: { default: plain ? new Footer({ children: [new Paragraph({ children: [run(' ', { size: 16 })] })] }) : footer }, children }],
   });
   return Packer.toBuffer(doc).then(buf => { fs.writeFileSync(outFile, buf); return { file: outFile }; });
 }
 
 if (require.main === module) {
   const args = process.argv.slice(2);
-  const cn = args.includes('--cn'), ms = args.includes('--mark-scheme');
+  const cn = args.includes('--cn'), ms = args.includes('--mark-scheme'), plain = args.includes('--plain');
   const [src, outFile] = args.filter(a => !a.startsWith('--'));
   const ex = JSON.parse(fs.readFileSync(src, 'utf8'));
   const total = sectionsOf(ex).reduce((t, sec) => t + secMarks(sec), 0);
   const pending = sectionsOf(ex).filter(sec => sec.pending).reduce((t, sec) => t + sec.pending.marks, 0);
-  build(ex, outFile, cn, ms).then(r => console.log('wrote', r.file, `(${total} marks${pending ? `, of which ${pending} still to be written` : ''})`)).catch(e => { console.error(e); process.exit(1); });
+  build(ex, outFile, cn, ms, plain).then(r => console.log('wrote', r.file, `(${total} marks${pending ? `, of which ${pending} still to be written` : ''})`)).catch(e => { console.error(e); process.exit(1); });
 }
 module.exports = { build };
