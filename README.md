@@ -30,6 +30,7 @@ Stage 3 (complete): all content written (Weeks 1 to 10, all years), assessment p
 | `design/brand-board.html` | Draft brand board (programme mark, series, colours, type, icons, templates) |
 | `design/assets/` | HIK \| SVS logo files |
 | `design/paste-kit.html` | Every paste-ready block for Claude Design (rebuild with `python3 design/build_paste_kit.py`) |
+| `Cover_lessons/Y8CI_PE_Indoor/` | PE cover lesson for Year 8CI, indoors (December 2026): team sports quiz, box breathing and mindful colouring. Slides, teacher sheet, question booklet, answer sheet, colouring sheets, bonus sheet, and all of them in one zip |
 
 ## Series
 

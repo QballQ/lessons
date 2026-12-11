@@ -6,3 +6,5 @@ design/export_tools/ready.json
 __pycache__/
 00_Teacher_Guide/One_pagers/source/fontcache/
 00_Teacher_Guide/One_pagers/source/html/
+Cover_lessons/*/source/html/
+Cover_lessons/*/source/fontcache/
